@@ -133,116 +133,121 @@ capitalised to match the English capitalisation of the damage type).
 
 ## Core rules terms
 
-To be filled in. Status is `todo` until a BG term is chosen.
+Proposals, status `proposed` until agreed. Labels in Title Case in English stay capitalised in
+Bulgarian (e.g. "Предимство", "Бонус действие"); generic words stay lowercase.
 
 ### Rolls and checks
 
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| ability check | | | todo |
-| saving throw | | | todo |
-| attack roll | | | todo |
-| Difficulty Class (DC) | | | todo |
-| Advantage | | | todo |
-| Disadvantage | | | todo |
-| Critical Hit | | | todo |
-| Proficiency Bonus | | | todo |
-| proficiency | | | todo |
-| Expertise | | | todo |
-| Heroic Inspiration | | | todo |
+| ability check | проверка на характеристика | | proposed |
+| saving throw | спасително хвърляне | спасяване | proposed (`Saving Throws` → Спасителни хвърляния) |
+| attack roll | хвърляне за атака | атакуващо хвърляне | proposed |
+| Difficulty Class (DC) | Клас на трудност (КТ) | Степен на трудност (СТ) | proposed ("DC 15" → "КТ 15") |
+| Advantage | Предимство | | proposed |
+| Disadvantage | Неизгода | Недостатък | proposed |
+| Critical Hit | Критичен удар | | proposed |
+| Proficiency Bonus | Бонус за владеене | Бонус за умелост | proposed |
+| proficiency | владеене | умелост | proposed ("you have proficiency in X" → "владееш X") |
+| Expertise | Експертност | Вещина | proposed (not "Майсторство": that is close to weapon mastery) |
+| Heroic Inspiration | Героично вдъхновение | | proposed |
 
 ### Defence and health
 
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| Armor Class (AC) | | | todo |
-| Hit Points (HP) | | | todo |
-| Temporary Hit Points | | | todo |
-| Hit Point Dice | | | todo |
-| Bloodied | | | todo |
-| Resistance | | | todo |
-| Vulnerability | | | todo |
-| Immunity | | | todo |
+| Armor Class (AC) | Клас на защита (КЗ) | Клас на бронята (КБ) | proposed |
+| Hit Points (HP) | Точки живот (ТЖ) | Жизнени точки | proposed |
+| Temporary Hit Points | Временни точки живот | | proposed |
+| Hit Point Dice | Зарове за живот | Зарове за точки живот | proposed |
+| Bloodied | Окървавен | Ранен | proposed (agrees with the noun, like conditions) |
+| Resistance | Устойчивост | | proposed |
+| Vulnerability | Уязвимост | | proposed |
+| Immunity | Имунитет | | proposed |
 
 ### Actions and time
 
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| action | | | todo |
-| Bonus Action | | | todo |
-| Reaction | | | todo |
-| turn | | | todo |
-| round | | | todo |
-| Initiative | | | todo |
-| Opportunity Attack | | | todo |
-| Short Rest | | | todo |
-| Long Rest | | | todo |
-| Difficult Terrain | | | todo |
-| Cover (Half / Three-Quarters / Total) | | | todo |
+| action | действие | | proposed |
+| Bonus Action | Бонус действие | Допълнително действие | proposed |
+| Reaction | Реакция | | proposed |
+| turn | ход | | proposed |
+| round | рунд | кръг | proposed |
+| Initiative | Инициатива | | proposed |
+| Opportunity Attack | Атака при възможност | | proposed |
+| Short Rest | Кратка почивка | | proposed |
+| Long Rest | Дълга почивка | | proposed |
+| Difficult Terrain | Труден терен | | proposed |
+| Cover (Half / Three-Quarters / Total) | Прикритие (Половин / Три четвърти / Пълно) | | proposed (if kept, Stealth should be Промъкване, not Прикриване) |
 
 ### Creatures
 
+Size labels are masculine, like conditions; in text they agree with the noun
+("Голямо или по-малко същество").
+
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| creature type | | | todo |
-| Aberration | | | todo |
-| Beast | | | todo |
-| Celestial | | | todo |
-| Construct | | | todo |
-| Dragon | | | todo |
-| Elemental | | | todo |
-| Fey | | | todo |
-| Fiend | | | todo |
-| Giant | | | todo |
-| Humanoid | | | todo |
-| Monstrosity | | | todo |
-| Ooze | | | todo |
-| Plant | | | todo |
-| Undead | | | todo |
-| Swarm of Tiny … | | | todo |
-| size | | | todo |
-| Tiny | | | todo |
-| Small | | | todo |
-| Medium | | | todo |
-| Large | | | todo |
-| Huge | | | todo |
-| Gargantuan | | | todo |
-| Speed | | | todo |
-| Walk / Burrow / Climb / Fly / Swim / Hover | | | todo |
-| senses | | | todo |
-| Blindsight | | | todo |
-| Darkvision | | | todo |
-| Tremorsense | | | todo |
-| Truesight | | | todo |
-| Passive Perception | | | todo |
-| Multiattack | | | todo |
-| Legendary Actions | | | todo |
-| Legendary Resistance | | | todo |
-| Challenge Rating (CR) | | | todo |
+| creature type | вид същество | тип същество | proposed |
+| Aberration | Аберация | | proposed |
+| Beast | Звяр | | proposed |
+| Celestial | Небожител | | proposed |
+| Construct | Конструкт | | proposed |
+| Dragon | Дракон | | proposed |
+| Elemental | Елементал | Стихиал | proposed |
+| Fey | Фея | Вълшебно същество | proposed |
+| Fiend | Изчадие | | proposed (not "Демон": Demon is a separate monster group) |
+| Giant | Великан | Гигант | proposed |
+| Humanoid | Хуманоид | | proposed |
+| Monstrosity | Изрод | Чудовище | proposed (keeps "чудовище" free for generic "monster") |
+| Ooze | Слуз | Желе | proposed |
+| Plant | Растение | | proposed |
+| Undead | Немъртъв | | proposed |
+| Swarm of Tiny … | Рояк от Мънички … | | proposed |
+| size | размер | | proposed |
+| Tiny | Мъничък | Миниатюрен | proposed |
+| Small | Малък | | proposed |
+| Medium | Среден | | proposed |
+| Large | Голям | | proposed |
+| Huge | Огромен | | proposed |
+| Gargantuan | Исполински | Гигантски | proposed |
+| Speed | Скорост | | proposed |
+| Walk / Burrow / Climb / Fly / Swim / Hover | Ходене / Ровене / Катерене / Летене / Плуване / Реене | Копаене (Burrow), Зависване (Hover) | proposed |
+| senses | сетива | | proposed |
+| Blindsight | Сляпо зрение | Слепоусещане | proposed |
+| Darkvision | Тъмновиждане | Нощно зрение | proposed |
+| Tremorsense | Вибрационно усещане | Трусоусещане | proposed |
+| Truesight | Истинско зрение | | proposed |
+| Passive Perception | Пасивно възприятие | | proposed |
+| Multiattack | Мултиатака | Множествена атака | proposed |
+| Legendary Actions | Легендарни действия | | proposed |
+| Legendary Resistance | Легендарна устойчивост | | proposed |
+| Challenge Rating (CR) | Степен на опасност (СО) | Ниво на предизвикателство (НП) | proposed |
 
 ### Spells
 
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| cantrip | | | todo |
-| spell slot | | | todo |
-| casting time | | | todo |
-| range | | | todo |
-| Self / Touch | | | todo |
-| components (Verbal, Somatic, Material) | | | todo |
-| duration | | | todo |
-| Instantaneous | | | todo |
-| Concentration | | | todo |
-| Ritual | | | todo |
-| spell save DC | | | todo |
-| spell attack | | | todo |
-| area of effect | | | todo |
-| Cone | | | todo |
-| Cube | | | todo |
-| Cylinder | | | todo |
-| Emanation | | | todo |
-| Line | | | todo |
-| Sphere | | | todo |
+| cast (a spell) | изричам (заклинание) | правя (заклинание) | proposed |
+| cantrip | магийка | малко заклинание | proposed |
+| spell slot | клетка за заклинание | слот за заклинание | proposed |
+| casting time | време за изричане | | proposed |
+| range | обхват | | proposed |
+| Self / Touch | Себе си / Допир | | proposed |
+| components (Verbal, Somatic, Material) | компоненти (Словесен, Жестов, Материален) | | proposed (the `V`/`S`/`M` codes stay English) |
+| duration | продължителност | | proposed |
+| Instantaneous | Мигновено | | proposed |
+| Concentration | Концентрация | | proposed |
+| Ritual | Ритуал | | proposed |
+| spell save DC | КТ за спасяване от заклинанията | | proposed |
+| spell attack | атака със заклинание | заклинателна атака | proposed |
+| area of effect | зона на действие | област на въздействие | proposed |
+| Cone | Конус | | proposed |
+| Cube | Куб | | proposed |
+| Cylinder | Цилиндър | | proposed |
+| Emanation | Излъчване | Еманация | proposed |
+| Line | Линия | | proposed |
+| Sphere | Сфера | | proposed |
 
 ### 2024 stat-block phrases
 
@@ -250,18 +255,18 @@ Counts are occurrences in `en/5e-SRD-Monsters.json`.
 
 | EN | BG | alternative | status |
 |----|----|-------------|--------|
-| Melee Attack Roll: (367) | | | todo |
-| Ranged Attack Roll: (50) | | | todo |
-| Hit: (440) | | | todo |
-| Miss: | | | todo |
-| Hit or Miss: (4) | | | todo |
-| Failure: (196) | | | todo |
-| Success: (102) | | | todo |
-| Failure or Success: (24) | | | todo |
-| First Failure: (9) / Second Failure: (12) | | | todo |
-| Trigger: (20) | | | todo |
-| Response: (19) | | | todo |
-| reach 5 ft. / range 80/320 ft. | | | todo (depends on O1) |
+| Melee Attack Roll: (367) | Хвърляне за атака в близък бой: | Хвърляне за атака отблизо: | proposed |
+| Ranged Attack Roll: (50) | Хвърляне за атака от разстояние: | Хвърляне за атака отдалеч: | proposed |
+| Hit: (440) | Попадение: | | proposed |
+| Miss: | Пропуск: | | proposed |
+| Hit or Miss: (4) | Попадение или пропуск: | | proposed |
+| Failure: (196) | Провал: | | proposed |
+| Success: (102) | Успех: | | proposed |
+| Failure or Success: (24) | Провал или успех: | | proposed |
+| First Failure: (9) / Second Failure: (12) | Първи провал: / Втори провал: | | proposed |
+| Trigger: (20) | Повод: | Условие: | proposed |
+| Response: (19) | Отговор: | | proposed (not "Реакция": clashes with Reaction) |
+| reach 5 ft. / range 80/320 ft. | досег 5 фута / обхват 80/320 фута | | proposed (units depend on O1) |
 
 ## Proposed
 
