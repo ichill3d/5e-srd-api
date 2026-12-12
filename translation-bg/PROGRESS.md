@@ -6,7 +6,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 
 | # | file | records | size | status | notes |
 |---|------|--------:|-----:|--------|-------|
-| 1 | `5e-SRD-Ability-Scores.json` | 6 | 3.4 KB | todo | a partial file already exists in `bg/` (only `str.full_name`), uncommitted; review when starting |
+| 1 | `5e-SRD-Ability-Scores.json` | 6 | 3.4 KB | todo |  |
 | 2 | `5e-SRD-Skills.json` | 18 | 5.5 KB | todo |  |
 | 3 | `5e-SRD-Conditions.json` | 15 | 8.0 KB | todo |  |
 | 4 | `5e-SRD-Damage-Types.json` | 13 | 1.9 KB | todo |  |
