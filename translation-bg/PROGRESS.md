@@ -28,7 +28,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 20 | `5e-SRD-Subclasses.json` | 12 | 32.6 KB | done | all 12 |
 | 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
 | 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | done | all 287; only `name` is text |
-| 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | todo | batches |
+| 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | in progress | `name` and `limited-to` done for all 277; `desc` (whole array, `desc[0]` = item-type line) in batches of ~30 KB, ~7 batches; `rarity` left in English (O8), `equipment_category`/`variants` are references and left out. English quirk mirrored: `ammunition-1` text says "a bonus" without +1 |
 | 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | done | all 339: `name`, `casting_time`, `range`, `duration`, `description`, `higher_level`, `material` (9 text batches); `heal_at_slot_level` ("+ MOD"), `components`, `attack_type`, `dc`, `area_of_effect` left out as codes. English quirks mirrored: "the spells ends" (animal-friendship), "ends it turn", "Monsters." with period, "Fiendwhich" (find-steed), "On failed save", leading spaces, `animate-objects` stat block crammed into `higher_level` (same for `giant-insect`, `summon-dragon`), `telekinesis` description cut off mid-sentence ("such as manipulating a simple tool,"), `spiritual-weapon` "every slot level", hyphens used as dashes, `teleport`/`reincarnate` tables flattened into text. Not mirrored: `wall-of-stone` typo "10-footby-20-foot" (written normally). Square areas ("N-foot square", "1 mile square") rendered "N на N", so the number check flags `control-water`, `elementalism`, `freezing-sphere`, `mirage-arcane`, `move-earth` on purpose |
 | 25 | `5e-SRD-Monsters.json` | 341 | 1.33 MB | todo | batches; largest file; nested `actions` etc. must be copied whole (see AGENT.md) |
 | | **total** | **2029** | **3.19 MB** | | |
@@ -52,6 +52,8 @@ Big files are done in batches; put the last finished `index` range in notes.
 | Spells | text 7 | `protection-from-poison` | `suggestion` | 53 spells, ~29 KB |
 | Spells | text 8 | `summon-dragon` | `water-breathing` | 31 spells, ~29 KB |
 | Spells | text 9 | `water-walk` | `zone-of-truth` | 8 spells, ~8 KB |
+| Magic-Items | names + limited-to | `adamantine-armor` | `wings-of-flying` | `name`, `limited-to` only |
+| Magic-Items | text 1 | `adamantine-armor` | `crystal-ball-of-telepathy` | 55 items, ~29 KB |
 
 ## Note
 

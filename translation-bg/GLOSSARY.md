@@ -511,3 +511,25 @@ All 339 spell names are in `bg/5e-SRD-Spells.json` (they reuse every name alread
 | Teleportation Outcome table: Mishap, Similar Area, Off Target, On Target | Резултат от телепортирането: Злополука, Подобна област, Встрани от целта, Точно в целта | |
 | Legendary magic item / Artifact | Легендарен магически предмет / Артефакт | `wish`; check against Magic-Items later |
 | tarrasque | тараск | `sequester`; check against Monsters later |
+
+### Magic-Items
+
+All 277 item names are in `bg/5e-SRD-Magic-Items.json`. Patterns and terms:
+
+| EN | BG | note |
+|----|----|------|
+| Wondrous Item / Potion / Ring / Rod / Staff / Wand / Scroll | Чудодеен предмет / Отвара / Пръстен / Скиптър / Жезъл / Пръчица / Свитък | `desc[0]` type lines; matches Equipment-Categories |
+| Armor (…) / Weapon (…) / Any Simple or Martial / Any Melee Weapon | Броня (…) / Оръжие (…) / всяко Просто или Бойно / всяко Оръжие за близък бой | |
+| X of Y (Cloak of Protection, Ring of Invisibility) | X на Y-та (Наметало на защитата, Пръстен на невидимостта) | "for doing" items → "за" (Ring of Water Walking → Пръстен за ходене по вода) |
+| -kind (Boots/Cloak of Elvenkind, Belt of Dwarvenkind) | на елфическия / джуджешкия род | |
+| Bag of Holding / Handy Haversack / Portable Hole | Бездънна торба / Удобна раница / Преносима дупка | |
+| Spellcaster (limited-to) | Заклинател | |
+| rarity: Common / Uncommon / Rare / Very Rare / Legendary / Artifact | Обикновен / Необичаен / Рядък / Много рядък / Легендарен / Артефакт | only in running text and tables; `rarity.name` stays English (O8) |
+| until the next dawn / regains … daily at dawn | до следващата зора / … всеки ден на зазоряване | |
+| command word | команда | |
+| Inner / Outer Plane; Plane of Air/Earth/Fire/Water | Вътрешен / Външен план; Планът на въздуха/земята/огъня/водата | |
+| Abyss, Acheron, Arborea, Arcadia, Beastlands, Bytopia, Carceri, Elysium, Gehenna, Hades, Limbo, Mechanus, Mount Celestia, Nine Hells, Pandemonium, Ysgard | Бездната, Ахерон, Арборея, Аркадия, Земите на зверовете, Битопия, Карцери, Елисий, Геена, Хадес, Лимбо, Механус, Планината Селестия, Деветте ада, Пандемониум, Исгард | |
+| creature types, plural (Aberrations … Undead; Monstrosities, Oozes) | Аберации … Немъртви; Чудовищности, Слузести | `ammunition-of-slaying` |
+| Bag of Tricks beasts; Treant, Shrieker Fungi, Bulette, Mummy, Mummy Lord; Water/Fire/Air Elemental | Невестулка, Гигантски плъх, Язовец … Тигър; Треант, Пищящи гъби, Булет, Мумия, Мумия-владетел; Воден/Огнен/Въздушен елементал | check all against Monsters later |
+| giant kinds: hill, frost, stone, fire, cloud, storm | хълмов, леден, каменен, огнен, облачен, бурен | |
+| duergar | дуергар | |
