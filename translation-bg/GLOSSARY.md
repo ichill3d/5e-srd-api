@@ -421,3 +421,30 @@ New recurring terms found while translating. Format: `EN | BG suggestion | index
 | Cantrip Versatility / Movement Speed Increase | Гъвкавост на магийките / Увеличена скорост на движение | |
 
 Spell names added for Spells: Chill Touch → Смразяващо докосване, Darkness → Мрак, False Life → Фалшив живот, Hellish Rebuke → Адски укор, Longstrider → Дълга крачка, Mending → Поправяне, Minor Illusion → Малка илюзия, Pass without Trace → Безследно преминаване, Poison Spray → Отровна пръска, Ray of Enfeeblement → Лъч на немощта.
+
+### Equipment (proposed)
+
+All 182 item names are in `bg/5e-SRD-Equipment.json`; the ones most worth a second look:
+
+| EN | BG | note |
+|----|----|------|
+| "X, Y" names (Clothes, Fine; Lantern, Hooded; Case, Map or Scroll) | "X, y" (Дрехи, изискани; Фенер, с капак; Калъф, за карти или свитъци) | English list-style kept; in running text → Изискани дрехи, Фенер с капак |
+| Chain Mail / Chain Shirt / Ring Mail / Scale Mail / Splint / Half Plate / Plate | Ризница / Верижна риза / Броня от халки / Люспеста броня / Шинна броня / Полулатна броня / Латна броня | |
+| Padded / Hide / Studded Leather Armor / Breastplate | Подплатена броня / Броня от кожи / Обкована кожена броня / Нагръдник | |
+| Club / Greatclub / Maul / Warhammer / War Pick / Light Hammer | Сопа / Голяма сопа / Голям чук / Боен чук / Бойна кирка / Лек чук | |
+| Flail / Morningstar / Glaive / Pike / Lance / Trident / Javelin / Dart / Blowgun | Боен цеп / Моргенщерн / Глефа / Пика / Рицарско копие / Тризъбец / Мятащо копие / Стреличка / Духалка | |
+| Bolts / Bullets / Needles | Арбалетни стрели / Куршуми / Игли | |
+| Ball Bearings / Caltrops | Сачми / Бодливи топчета | |
+| Flask / Vial / Jug / Waterskin | Манерка / Шишенце / Кана / Мех за вода | |
+| Rations / Tinderbox / Block and Tackle / Spyglass | Провизии / Огниво / Скрипец / Далекоглед | |
+| Component Pouch | Кесия за съставки | |
+| Holy Water / Potion of Healing / Antitoxin | Светена вода / Отвара за лекуване / Противоотрова | |
+| Amulet / Emblem / Reliquary / Orb / Rod / Staff / Wand | Амулет / Емблема / Реликварий / Кълбо / Скиптър / Жезъл / Пръчица | Staff ≠ Quarterstaff (Тояга) |
+| SP (silver pieces) | СМ (сребърни монети) | CP → ММ (медни монети) when needed |
+| gallon / pint / ounce / cubic foot | галон / пинта / унция / кубичен фут | kept like feet and pounds (A2) |
+| Utilize action | действие Използване | |
+| Indifferent (attitude) | Безразличен | |
+| High Jump / Long Jump | Висок скок / Дълъг скок | |
+| extreme cold | силен студ | |
+| Gameplay Toolbox | „Инструментариум за играта“ | chapter name |
+| Malnutrition / dehydration | „Недохранване“ / обезводняване | |

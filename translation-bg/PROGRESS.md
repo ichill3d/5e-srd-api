@@ -23,7 +23,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 15 | `5e-SRD-Proficiencies.json` | 74 | 34.5 KB | done | only `name`; prefixes "Skill:"/"Tool:"/"Saving Throw:" → "Умение:"/"Инструмент:"/"Спасително хвърляне:", reusing bg Skills and ability abbreviations; `type` left in English (O8) |
 | 16 | `5e-SRD-Traits.json` | 68 | 54.9 KB | done | `name`, `description`, `proficiency_choices.desc`; `spells[].uses`/`recovery` ("Proficiency Bonus", "Long Rest") left in English as enum-like (O8); line counts and all numbers match English |
 | 17 | `5e-SRD-Poisons.json` | 14 | 6.1 KB | done | `type` left in English (O8) |
-| 18 | `5e-SRD-Equipment.json` | 182 | 195.4 KB | todo | batches |
+| 18 | `5e-SRD-Equipment.json` | 182 | 195.4 KB | done | `name`, `description`, `utilize[].name` (whole `utilize` copied), `don_time`/`doff_time`, `notes`; references (`craft`, `contents`, `storage`, `properties`, `mastery`…) and `cost`/`damage` left out. English quirks mirrored: `bottle-glass` "11/2 pints" (= 1½), `ladder` stray "Lamp (5 SP)", `lamp` and `oil` missing final period, utilize names with leading ": " or space and lowercase "sew" |
 | 19 | `5e-SRD-Classes.json` | 12 | 190.6 KB | done | all 12; English quirks mirrored: druid `(a) … or (a) 50 GP`, wizard "two level four spells" (Features say four level 1 spells) |
 | 20 | `5e-SRD-Subclasses.json` | 12 | 32.6 KB | done | all 12 |
 | 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
