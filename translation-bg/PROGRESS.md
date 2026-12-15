@@ -29,7 +29,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
 | 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | done | all 287; only `name` is text |
 | 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | todo | batches |
-| 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | in progress | `name`, `casting_time`, `range`, `duration` done for all 339; `description`/`higher_level`/`material` in batches (~30 KB of English each, ~8 batches); `heal_at_slot_level` ("+ MOD"), `components`, `attack_type`, `dc`, `area_of_effect` left out as codes. English quirks mirrored: "the spells ends" (animal-friendship), "ends it turn", "Monsters." with period, leading spaces, `animate-objects` stat block crammed into `higher_level` |
+| 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | done | all 339: `name`, `casting_time`, `range`, `duration`, `description`, `higher_level`, `material` (9 text batches); `heal_at_slot_level` ("+ MOD"), `components`, `attack_type`, `dc`, `area_of_effect` left out as codes. English quirks mirrored: "the spells ends" (animal-friendship), "ends it turn", "Monsters." with period, "Fiendwhich" (find-steed), "On failed save", leading spaces, `animate-objects` stat block crammed into `higher_level` (same for `giant-insect`, `summon-dragon`), `telekinesis` description cut off mid-sentence ("such as manipulating a simple tool,"), `spiritual-weapon` "every slot level", hyphens used as dashes, `teleport`/`reincarnate` tables flattened into text. Not mirrored: `wall-of-stone` typo "10-footby-20-foot" (written normally). Square areas ("N-foot square", "1 mile square") rendered "N на N", so the number check flags `control-water`, `elementalism`, `freezing-sphere`, `mirage-arcane`, `move-earth` on purpose |
 | 25 | `5e-SRD-Monsters.json` | 341 | 1.33 MB | todo | batches; largest file; nested `actions` etc. must be copied whole (see AGENT.md) |
 | | **total** | **2029** | **3.19 MB** | | |
 
@@ -44,6 +44,14 @@ Big files are done in batches; put the last finished `index` range in notes.
 | Classes, Subclasses, Features, Levels | other 11 classes | `barbarian` | `evoker-overchannel` | completes all four files |
 | Spells | names + short fields | `acid-arrow` | `zone-of-truth` | `name`, `casting_time`, `range`, `duration` only |
 | Spells | text 1 | `acid-arrow` | `charm-monster` | 40 spells, ~27 KB |
+| Spells | text 2 | `charm-person` | `detect-thoughts` | 44 spells, ~30 KB |
+| Spells | text 3 | `dimension-door` | `fire-shield` | 41 spells, ~29 KB |
+| Spells | text 4 | `fire-storm` | `heroism` | 40 spells, ~29 KB; also changed "обсег" → "досег" (reach) in earlier Spells and Equipment text to match Weapon-Properties |
+| Spells | text 5 | `hex` | `meteor-swarm` | 47 spells, ~29 KB |
+| Spells | text 6 | `mind-blank` | `protection-from-evil-and-good` | 35 spells, ~30 KB |
+| Spells | text 7 | `protection-from-poison` | `suggestion` | 53 spells, ~29 KB |
+| Spells | text 8 | `summon-dragon` | `water-breathing` | 31 spells, ~29 KB |
+| Spells | text 9 | `water-walk` | `zone-of-truth` | 8 spells, ~8 KB |
 
 ## Note
 

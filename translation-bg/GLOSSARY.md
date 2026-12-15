@@ -474,3 +474,40 @@ All 339 spell names are in `bg/5e-SRD-Spells.json` (they reuse every name alread
 | Overgrowth / Enrichment (Plant Growth) | Буен растеж / Обогатяване | |
 | Stat block lines | Хвърляне за атака в близък бой: …, обсег 5 фута. Попадение: … | first used in `animate-objects`; reuse in Monsters |
 | Bane / Dream | Злощастие / Съновидение | renamed to avoid clashes with Hex (Проклятие) and Sleep (Сън) |
+| Heavily Obscured | Силно затъмнен | spells batch 2 |
+| Upper Planes / Elemental Planes | Горните планове / Елементалните планове | |
+| Feywild / Shadowfell | Царството на феите / Царството на сенките | |
+| Ghoul / Ghast / Wight / Mummy / Skeleton / Zombie | Гул / Гаст / Уайт / Мумия / Скелет / Зомби | check in Monsters |
+| Copper Piece | Медна монета | |
+| vehicle | превозно средство | |
+| Using a Higher-Level Spell Slot | Използване на клетка за заклинание от по-високо ниво | inline label in `cure-wounds` |
+| Study action | действието Изучаване | spells batch 3 |
+| Passive Perception | Пасивно Възприятие | |
+| Border Ethereal / Outer Planes | Етерната граница / Външните планове | |
+| Recharges after a Long Rest | Презарежда се след Дълга почивка | stat blocks; reuse in Monsters |
+| Wisdom Saving Throw: DC … Failure: | Спасително хвърляне за Мъдрост: КТ … Провал: | stat blocks; reuse in Monsters |
+| Bat, Cat, Frog, Hawk, Lizard, Octopus, Owl, Rat, Raven, Spider, Weasel | Прилеп, Котка, Жаба, Ястреб, Гущер, Октопод, Бухал, Плъх, Гарван, Паяк, Невестулка | familiar forms; check in Monsters |
+| Otherworldly Steed | Неземен жребец | |
+| reach (melee) | досег | as in Weapon-Properties `reach` = Досег; "within reach" → "в досега си". Never "обсег" |
+| Attunement | Настройване | spells batch 4 (`greater-restoration`) |
+| explosive rune / spell glyph (Glyph of Warding) | взривна руна / руна със заклинание | |
+| Giant Insect | Гигантско насекомо | stat block; centipede / spider / wasp → стоножка / паяк / оса |
+| demiplane | полуплан | spells batch 5 (`imprisonment`, `maze`) |
+| extradimensional (space, dwelling) | извънпространствен | `magnificent-mansion` |
+| trigger (Glyph of Warding, Magic Mouth, Imprisonment) | задействане / условие | |
+| Divination spell (school named in text) | заклинание за Прорицание | school name capitalised, as in English |
+| scrying sensor | сензор за ясновидство | `nondetection`, `private-sanctum` |
+| Riding Horse (stat block) | Ездитен кон | `phantom-steed`; check against Monsters later |
+| Elemental Plane of Fire / Nine Hells | Елементалният план на огъня / Деветте ада | `plane-shift` |
+| Failed Save: / Successful Save: / Additional Effects: (Prismatic tables) | Неуспешно спасително хвърляне: / Успешно спасително хвърляне: / Допълнителни ефекти: | |
+| Red, Orange, Yellow, Green, Blue, Indigo, Violet (rays/layers) | Червено, Оранжево, Жълто, Зелено, Синьо, Индиго, Виолетово | |
+| Influence / Search (actions) | действието Влияние / Търсене | `speak-with-animals`, `spike-growth` |
+| Stable (0 HP) | Стабилен | `spare-the-dying` |
+| Verbal / Somatic component | Вербален / Соматичен компонент | `silence`, `slow` |
+| Draconic Spirit (stat block); Rend; Shared Resistances | Драконов дух; Разкъсване; Споделени устойчивости | `summon-dragon` |
+| Resistances / Immunities (stat-block labels) | Устойчивости / Имунитети | |
+| Material Plane | Материалният план | `teleportation-circle` |
+| sigil sequence | последователност от знаци | `teleport`, `teleportation-circle` |
+| Teleportation Outcome table: Mishap, Similar Area, Off Target, On Target | Резултат от телепортирането: Злополука, Подобна област, Встрани от целта, Точно в целта | |
+| Legendary magic item / Artifact | Легендарен магически предмет / Артефакт | `wish`; check against Magic-Items later |
+| tarrasque | тараск | `sequester`; check against Monsters later |
