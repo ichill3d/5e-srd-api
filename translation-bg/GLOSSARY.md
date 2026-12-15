@@ -11,16 +11,16 @@ Status values: `agreed` (use it), `proposed` (use it until changed; may be revis
 | # | Topic | Decision |
 |---|-------|----------|
 | A1 | Dice notation | Keep the Latin "d": `1d6`, `2d8 + 3`, `d20`. Never Cyrillic `д` or `к`. |
+| A2 | Units of distance (was O1) | Keep feet: `30 фута`, `5 фута`; numbers unchanged. |
+| A3 | Proper names (was O2) | Translate: Fighter → Воин, Champion → Шампион; same for species, spells, magic items. |
+| A4 | Addressing the reader (was O3) | `ти`: "Получаваш Предимство…", "твоите хвърляния за атака". |
+| A5 | Dexterity (was O4) | Ловкост (ЛОВ). Sleight of Hand → Бързи ръце. |
+| A6 | Constitution (was O5) | Издръжливост (ИЗД). |
 
 ### OPEN
 
 | # | Topic | Options | Notes |
 |---|-------|---------|-------|
-| O1 | **OPEN:** units of distance | keep feet (`30 фута`) **or** convert to metres (`9 м`) | `ru/` kept feet. Affects Spells `range` and `description`, Monsters `speed`, `senses`, `languages`, every "ft." in text. Converting changes numbers inside text, which the rules key on (5-ft. grid). |
-| O2 | **OPEN:** translate proper names? | translate **or** keep English (or transliterate) for class, species, spell and magic item names | Affects `name` in Classes, Subclasses, Species, Subspecies, Spells, Magic-Items, and every mention of them in text. |
-| O3 | **OPEN:** addressing the reader | `ти` **or** `Вие` | English rules text says "you" throughout (Conditions, Feats, Features, Spells). |
-| O4 | **OPEN:** Dexterity | **Ловкост** (ЛОВ) **or** Сръчност (СРЪ) | If Ловкост, "Sleight of Hand" must not be "Ловкост на ръцете" (see Skills). |
-| O5 | **OPEN:** Constitution | **Издръжливост** (ИЗД) **or** Телосложение (ТЕЛ) | |
 | O6 | **OPEN:** weapon mastery Nick | **Резка** **or** Бърз удар | |
 | O7 | **OPEN:** weapon mastery Vex | **Тормоз** **or** Притискане | |
 | O8 | **OPEN:** enum-like label fields | translate **or** keep English | Proficiencies `type` (`Skills`, `Saving Throws` …), Feats `type` (`origin`, `general` …), Poisons `type` (`contact`, `ingested` …), Monsters `size` / `type`, Magic-Items `rarity.name`. Clients may filter on these values. Until decided, leave them in English. |
@@ -32,8 +32,8 @@ Status values: `agreed` (use it), `proposed` (use it until changed; may be revis
 | index | EN | BG | alternative | status |
 |-------|----|----|-------------|--------|
 | str | Strength (STR) | Сила (СИЛ) | | proposed |
-| dex | Dexterity (DEX) | Ловкост (ЛОВ) | Сръчност (СРЪ) | OPEN (O4) |
-| con | Constitution (CON) | Издръжливост (ИЗД) | Телосложение (ТЕЛ) | OPEN (O5) |
+| dex | Dexterity (DEX) | Ловкост (ЛОВ) | | agreed (A5) |
+| con | Constitution (CON) | Издръжливост (ИЗД) | | agreed (A6) |
 | int | Intelligence (INT) | Интелект (ИНТ) | | proposed |
 | wis | Wisdom (WIS) | Мъдрост (МЪД) | | proposed |
 | cha | Charisma (CHA) | Харизма (ХАР) | | proposed |
@@ -274,3 +274,114 @@ New recurring terms found while translating. Format: `EN | BG suggestion | index
 
 | EN | BG | where | note |
 |----|----|-------|------|
+| condition | състояние | Conditions | "имаш състоянието Ослепен" |
+| D20 Test | Тест с d20 | Conditions `exhaustion` | |
+| Exhaustion level | ниво на Изтощение | Conditions `exhaustion` | |
+| line of sight | пряка видимост | Conditions `frightened` | |
+| within 5 feet of | в рамките на 5 фута от | Conditions, Weapon-Mastery | |
+| has Advantage/Disadvantage on X | има Предимство/Неизгода при X | Conditions | "Attack rolls against you have Advantage" → "Хвърлянията за атака срещу теб са с Предимство" |
+| ability modifier | модификатор на характеристика | Weapon-Mastery `cleave` | "Strength modifier" → "модификатор за Сила" |
+| Strength score | стойност на Сила | Weapon-Properties `heavy` | |
+| Attack action / Magic action | действието Атака / действието Магия | Weapon-Mastery `nick`, Features `fighter-action-surge` | |
+| Melee weapon / Ranged weapon | Оръжие за близък бой / Оръжие за далечен бой | Weapon-Properties `heavy` | |
+| melee attack / ranged attack | атака в близък бой / атака от разстояние | Weapon-Properties | matches the stat-block phrases |
+| Simple / Martial weapons | Прости / Бойни оръжия | Features `fighter-weapon-mastery` | |
+| Ammunition, Finesse, Heavy, Light, Loading, Range, Reach, Thrown, Two-Handed, Versatile | Боеприпаси, Изящно, Тежко, Леко, Презареждане, Обхват, Досег, Метателно, Двуръчно, Универсално | Weapon-Properties | adjectives agree with "оръжие" (neuter) |
+| mastery property | свойство за майсторство | Features `fighter-weapon-mastery` | |
+| Unarmed Strike | Невъоръжен удар | Features `champion-improved-critical` | |
+| Death Saving Throw | Спасително хвърляне срещу смърт | Features `champion-survivor` | |
+| feat | талант | Features `fighter-fighting-style` | "Feats" → „Таланти“ |
+| feature (class feature) | способност | Features | "Fighter Features table" → "таблицата Способности на Воина"; changed from умение, which clashed with skill |
+| skill | умение | Skills, Features | "skill proficiency" → "умение, което владееш" |
+| ability (generic, "gain the ability to") | възможност | Features | avoids clashing with способност (feature) |
+| subclass | подклас | Features `fighter-subclass` | |
+| Fighter level | ниво на Воин | Features | |
+| Fighter / Champion | Воин / Шампион | Classes, Subclasses, Levels | per A3 |
+| Fighting Style | Боен стил | Features | Defense (fighting style) → Защита |
+| Second Wind | Второ дихание | Features | |
+| Weapon Mastery | Майсторство с оръжия | Features | |
+| Action Surge | Изблик на действие | Features | |
+| Ability Score Improvement | Подобряване на характеристика | Features | recurs in every class |
+| Extra Attack | Допълнителна атака | Features | recurs in other classes |
+| Epic Boon | Епичен дар | Features | Boon of Combat Prowess → Дар на бойната мощ |
+| Shortsword, Dagger | Къс меч, Кинжал | Weapon-Properties `light` | Equipment names, check in Phase 2 |
+| Chain Mail, Greatsword, Flail, Javelin, Dungeoneer's Pack, Studded Leather Armor, Scimitar, Longbow, Arrows, Quiver | Ризница, Голям меч, Боен цеп, Мятащо копие, Комплект за подземия, Обкована кожена броня, Ятаган, Дълъг лък, Стрели, Колчан | Classes `fighter` | Equipment names, check in Phase 2 |
+| GP (gold pieces) | ЗМ (златни монети) | Classes `fighter` | |
+| species | вид | Species `human` | "Choose a size when you select this species" → "Избери размер, когато избираш този вид" |
+| Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc, Tiefling | Драконороден, Джудже, Елф, Гном, Голиат, Полуръст, Човек, Орк, Тифлинг | Species | per A3; alternatives: Хобит (Halfling) |
+
+### Classes (proposed while translating Classes, Subclasses, Features, Levels)
+
+| EN | BG | note |
+|----|----|------|
+| Barbarian, Bard, Cleric, Druid, Monk, Paladin, Ranger, Rogue, Sorcerer, Warlock, Wizard | Варварин, Бард, Жрец, Друид, Монах, Паладин, Следотърсач, Мошеник, Чародей, Чернокнижник, Магьосник | per A3 |
+| Path of the Berserker, College of Lore, Life Domain, Circle of the Land, Warrior of the Open Hand, Oath of Devotion, Hunter, Thief, Draconic Sorcery, Fiend Patron, Evoker | Път на Берсерка, Колеж на Знанието, Домейн на Живота, Кръг на Земята, Воин на Отворената длан, Клетва за Преданост, Ловец, Крадец, Драконово чародейство, Покровител Изчадие, Въплътител | Levels use the short form: Берсерк, Знание, Живот, Земя, Отворена длан, Преданост |
+| Spellcasting (feature) | Заклинателство | |
+| Cantrips / Spell Slots / Prepared Spells / Spellcasting Ability / Spellcasting Focus | Магийки / Клетки за заклинания / Подготвени заклинания / Заклинателна характеристика / Заклинателен фокус | |
+| spell list / spellbook | списък със заклинания / книга със заклинания | |
+| Arcane Focus / Druidic Focus / Holy Symbol | Тайнствен фокус / Друидски фокус / Свещен символ | |
+| Channel Divinity | Насочване на божествеността | Cleric, Paladin |
+| Divine Strike (Cleric) / Divine Smite (spell) | Божествен удар / Божествено наказание | Smite → наказание everywhere, to keep the two apart |
+| Rage / Rage Damage | Ярост / Щети от Ярост | |
+| Bardic Inspiration | Бардово вдъхновение | |
+| Wild Shape | Див облик | |
+| Focus Points / Martial Arts die | Точки фокус / зар за Бойни изкуства | |
+| Flurry of Blows / Patient Defense / Step of the Wind | Вихър от удари / Търпелива защита / Стъпка на вятъра | |
+| Sneak Attack / Cunning Strike / Cunning Action | Подла атака / Хитър удар / Хитро действие | |
+| Sorcery Points / Metamagic / Innate Sorcery | Точки чародейство / Метамагия / Вродена магия | |
+| Pact Magic / Eldritch Invocations / Mystic Arcanum | Пактова магия / Зловещи призиви / Мистичен аркан | |
+| Lay On Hands / Aura of Protection | Полагане на ръце / Аура на защитата | |
+| Dash, Disengage, Dodge, Hide, Utilize, Magic (actions) | Бяг, Оттегляне, Отбягване, Скриване, Използване, Магия | Withdraw (Cunning Strike) → Отстъпление; Evasion → Изплъзване |
+| Grapple / Shove | Сграбчване / Блъскане | |
+| Bright Light / Dim Light | Ярка светлина / Слаба светлина | |
+| Half / Three-Quarters / Total Cover | Половин прикритие / Прикритие три четвърти / Пълно прикритие | |
+| Climb / Swim / Fly Speed | Скорост на катерене / на плуване / на летене | |
+| Lower Planes / Outer Planes | Долните планове / Външните планове | |
+| Game Master (GM) | Водещ на играта (ВИ) | |
+| stat block | блок със статистики | |
+| pound (weight) | паунд | kept like feet (A2) |
+| Rules Glossary / Character Creation / Spells / Monsters / Feats | „Речник на правилата“ / „Създаване на персонаж“ / „Заклинания“ / „Чудовища“ / „Таланти“ | chapter names, in „…“ quotes |
+| Boon of Combat Prowess / Irresistible Offense / Spell Recall / Fate / Dimensional Travel / Truesight / the Night Spirit | Дар на бойната мощ / на неудържимото нападение / на заклинателната памет / на съдбата / на пространствените пътувания / на истинското зрение / на нощния дух | Feats |
+
+### Spell names used in class text (apply in Spells)
+
+| EN | BG |
+|----|----|
+| Acid Splash, Aid, Alter Self, Animal Friendship, Arcane Eye, Aura of Life | Киселинен плясък, Подкрепа, Промяна на себе си, Приятелство с животни, Тайнствено око, Аура на живота |
+| Beacon of Hope, Bless, Blight, Blur, Burning Hands, Charm Monster, Charm Person | Фар на надеждата, Благословия, Изсъхване, Размиване, Горящи ръце, Омайване на чудовище, Омайване на личност |
+| Chromatic Orb, Color Spray, Command, Commune, Cone of Cold, Contact Other Plane, Cure Wounds | Хроматично кълбо, Цветна вълна, Заповед, Общение, Конус от студ, Връзка с друг план, Лекуване на рани |
+| Dancing Lights, Death Ward, Detect Magic, Dispel Magic, Dissonant Whispers, Divine Smite, Dragon's Breath, Druidcraft | Танцуващи светлини, Защита от смърт, Откриване на магия, Разсейване на магия, Нестройни шепоти, Божествено наказание, Драконов дъх, Друидство |
+| Eldritch Blast, Ensnaring Strike, Faerie Fire, Fear, Feather Fall, Find Familiar, Find Steed, Fire Bolt, Fire Shield, Fireball | Зловещ взрив, Оплитащ удар, Вълшебен огън, Страх, Перено падане, Намиране на фамилиар, Намиране на ездитно животно, Огнена стрела, Огнен щит, Огнено кълбо |
+| Flame Strike, Fly, Fog Cloud, Freedom of Movement, Geas, Greater Restoration, Guardian of Faith, Guidance, Guiding Bolt | Огнен стълб, Летене, Облак мъгла, Свобода на движението, Зарок, Голямо възстановяване, Пазител на вярата, Напътствие, Насочващ лъч |
+| Hallow, Healing Word, Heroism, Hex, Hold Person, Hunter's Mark, Ice Storm, Identify, Insect Plague | Освещаване, Лечебно слово, Героизъм, Проклятие, Сковаване на личност, Белег на ловеца, Ледена буря, Разпознаване, Нашествие на насекоми |
+| Legend Lore, Lesser Restoration, Light, Lightning Bolt, Mage Armor, Mage Hand, Magic Missile, Mass Cure Wounds, Mass Healing Word, Misty Step | Знание за легендите, Малко възстановяване, Светлина, Мълния, Магическа броня, Магическа ръка, Магически снаряд, Масово лекуване на рани, Масово лечебно слово, Мъглива стъпка |
+| Polymorph, Power Word Heal, Power Word Kill, Prestidigitation, Produce Flame, Protection from Evil and Good | Превъплъщение, Слово на силата: Изцеление, Слово на силата: Смърт, Фокусничество, Създаване на пламък, Защита от зло и добро |
+| Ray of Frost, Ray of Sickness, Revivify, Sacred Flame, Scorching Ray, Searing Smite, Shield of Faith, Shocking Grasp, Sleep, Sleet Storm | Лъч на скреж, Лъч на болестта, Съживяване, Свещен пламък, Изгарящ лъч, Изгарящо наказание, Щит на вярата, Шокова хватка, Сън, Суграшична буря |
+| Sorcerous Burst, Speak with Animals, Starry Wisp, Stinking Cloud, Suggestion, Summon Dragon, Thaumaturgy, Thunderwave, Tree Stride | Чародейски изблик, Говор с животни, Звездна искрица, Вонящ облак, Внушение, Призоваване на дракон, Тауматургия, Гръмовна вълна, Ход през дървета |
+| Vicious Mockery, Wall of Fire, Wall of Stone, Web, Wish, Zone of Truth | Злобна подигравка, Огнена стена, Каменна стена, Паяжина, Желание, Зона на истината |
+
+### Equipment names used in class text (check in Equipment)
+
+| EN | BG |
+|----|----|
+| Greataxe, Handaxe, Mace, Sickle, Quarterstaff, Spear, Longsword, Halberd, Shortbow | Голяма брадва, Ръчна брадва, Боздуган, Сърп, Тояга, Копие, Дълъг меч, Алебарда, Къс лък |
+| Leather Armor, Chain Shirt, Shield, Robe, Book, Spellbook | Кожена броня, Верижна риза, Щит, Роба, Книга, Книга със заклинания |
+| Explorer's / Entertainer's / Priest's / Burglar's / Scholar's Pack | Комплект за изследовател / за артист / за свещеник / за обирджия / за учен |
+| Musical Instrument, Artisan's Tools, Thieves' Tools, Herbalism Kit, Poisoner's Kit, Spell Scroll | Музикален инструмент, Занаятчийски инструменти, Крадешки инструменти, Билкарски комплект, Отровителски комплект, Свитък със заклинание |
+
+### Phase 1–2 small files (proposed)
+
+| EN | BG | where | note |
+|----|----|-------|------|
+| alignment | мироглед | Alignments | Lawful/Neutral/Chaotic + Good/Evil → Законно/Неутрално/Хаотично + добър/зъл; Unaligned → Без мироглед |
+| Common, Common Sign Language, Draconic, Dwarvish, Elvish, Giant, Gnomish, Goblin, Halfling, Orc | Общ, Общ жестов език, Драконов, Джуджешки, Елфически, Великански, Гномски, Гоблински, Полуръстски, Оркски | Languages | |
+| Abyssal, Celestial, Deep Speech, Druidic, Infernal, Primordial, Sylvan, Thieves' Cant, Undercommon | Бездънен, Небесен, Глъбинна реч, Друидски, Адски, Първичен, Силвански, Крадешки жаргон, Подземен общ | Languages | Primordial dialects: Аквански, Ауран, Игнан, Терански |
+| feat names (Alert, Magic Initiate, Savage Attacker, Skilled, Grappler, Archery, Defense, Great Weapon Fighting, Two-Weapon Fighting) | Бдителен, Посветен в магията, Свиреп нападател, Умел, Борец, Стрелба с лък, Защита, Бой с големи оръжия, Бой с две оръжия | Feats | |
+| Ability Score Increase | Увеличение на характеристика | Feats | |
+| Darkness | Мрак | Feats `boon-of-the-night-spirit` | |
+| Acolyte, Criminal, Sage, Soldier | Послушник, Престъпник, Мъдрец, Войник | Backgrounds | |
+| Choose A or B: (A) … (B) | Избери А или Б: (А) … (Б) | Backgrounds | Cyrillic letters in option labels |
+| Draconic Ancestor / Elven Lineage / Gnomish Lineage / Giant Ancestry / Fiendish Legacy | Драконов прародител / Елфическо потекло / Гномско потекло / Великански произход / Адско наследство | Subspecies | Drow → Дроу, High Elf → Висш елф, Wood Elf → Горски елф, Forest/Rock Gnome → Горски/Скален гном |
+| equipment categories (Adventuring Gear, Equipment Packs, Gaming Sets, Potions, Rings, Staffs, Wands, Wondrous Items …) | Снаряжение за приключения, Комплекти снаряжение, Игрални комплекти, Отвари, Пръстени, Жезли, Пръчици, Чудодейни предмети … | Equipment-Categories | see the file for all 30 |
+| Calligrapher's Supplies, Parchment, Crowbar, Pouch, Traveler's Clothes, Healer's Kit | Калиграфски принадлежности, Пергамент, Лост, Кесия, Пътнически дрехи, Лечителски комплект | Backgrounds | Equipment names, check in Equipment |
+| poison names | see `bg/5e-SRD-Poisons.json` | Poisons | e.g. Assassin's Blood → Кръв на убиеца, Purple Worm Poison → Отрова от лилав червей |

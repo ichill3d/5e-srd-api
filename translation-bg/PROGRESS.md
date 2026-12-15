@@ -6,28 +6,28 @@ Big files are done in batches; put the last finished `index` range in notes.
 
 | # | file | records | size | status | notes |
 |---|------|--------:|-----:|--------|-------|
-| 1 | `5e-SRD-Ability-Scores.json` | 6 | 3.4 KB | todo |  |
-| 2 | `5e-SRD-Skills.json` | 18 | 5.5 KB | todo |  |
-| 3 | `5e-SRD-Conditions.json` | 15 | 8.0 KB | todo |  |
-| 4 | `5e-SRD-Damage-Types.json` | 13 | 1.9 KB | todo |  |
-| 5 | `5e-SRD-Magic-Schools.json` | 8 | 1.3 KB | todo |  |
-| 6 | `5e-SRD-Weapon-Mastery-Properties.json` | 8 | 2.8 KB | todo |  |
-| 7 | `5e-SRD-Weapon-Properties.json` | 10 | 3.8 KB | todo |  |
-| 8 | `5e-SRD-Alignments.json` | 10 | 3.6 KB | todo |  |
-| 9 | `5e-SRD-Languages.json` | 19 | 2.9 KB | todo |  |
-| 10 | `5e-SRD-Equipment-Categories.json` | 30 | 82.2 KB | todo | only `name` is text (`equipment` is references) |
-| 11 | `5e-SRD-Species.json` | 9 | 9.7 KB | todo |  |
-| 12 | `5e-SRD-Subspecies.json` | 24 | 16.6 KB | todo |  |
-| 13 | `5e-SRD-Backgrounds.json` | 4 | 15.8 KB | todo |  |
-| 14 | `5e-SRD-Feats.json` | 17 | 9.7 KB | todo |  |
+| 1 | `5e-SRD-Ability-Scores.json` | 6 | 3.4 KB | done |  |
+| 2 | `5e-SRD-Skills.json` | 18 | 5.5 KB | done |  |
+| 3 | `5e-SRD-Conditions.json` | 15 | 8.0 KB | done | English `petrified` repeats 3 lines and `unconscious` has a stray `**`; mirrored as in English |
+| 4 | `5e-SRD-Damage-Types.json` | 13 | 1.9 KB | done |  |
+| 5 | `5e-SRD-Magic-Schools.json` | 8 | 1.3 KB | done |  |
+| 6 | `5e-SRD-Weapon-Mastery-Properties.json` | 8 | 2.8 KB | done | `nick`, `vex` names use the O6/O7 first option; revise when decided |
+| 7 | `5e-SRD-Weapon-Properties.json` | 10 | 3.8 KB | done |  |
+| 8 | `5e-SRD-Alignments.json` | 10 | 3.6 KB | done | `abbreviation` translated too (ЗД, НД, … БМ), like ability-score `name` |
+| 9 | `5e-SRD-Languages.json` | 19 | 2.9 KB | done | empty `note` left out |
+| 10 | `5e-SRD-Equipment-Categories.json` | 30 | 82.2 KB | done | only `name` |
+| 11 | `5e-SRD-Species.json` | 9 | 9.7 KB | done | only `name` and `size_options.desc` are text; `type`/`size` left in English (O8) |
+| 12 | `5e-SRD-Subspecies.json` | 24 | 16.6 KB | done | only `name`; `traits` are references |
+| 13 | `5e-SRD-Backgrounds.json` | 4 | 15.8 KB | done | `name`, `equipment_options[].desc`, `proficiency_choices[].desc`; `feat.note` and item `note` sit inside references, left in English |
+| 14 | `5e-SRD-Feats.json` | 17 | 9.7 KB | done | `type` and `prerequisites.feature_named` left in English (O8 / code) |
 | 15 | `5e-SRD-Proficiencies.json` | 74 | 34.5 KB | todo |  |
 | 16 | `5e-SRD-Traits.json` | 68 | 54.9 KB | todo |  |
-| 17 | `5e-SRD-Poisons.json` | 14 | 6.1 KB | todo |  |
+| 17 | `5e-SRD-Poisons.json` | 14 | 6.1 KB | done | `type` left in English (O8) |
 | 18 | `5e-SRD-Equipment.json` | 182 | 195.4 KB | todo | batches |
-| 19 | `5e-SRD-Classes.json` | 12 | 190.6 KB | todo | batches |
-| 20 | `5e-SRD-Subclasses.json` | 12 | 32.6 KB | todo |  |
-| 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | todo | batches |
-| 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | todo | batches; only `name` is text |
+| 19 | `5e-SRD-Classes.json` | 12 | 190.6 KB | done | all 12; English quirks mirrored: druid `(a) … or (a) 50 GP`, wizard "two level four spells" (Features say four level 1 spells) |
+| 20 | `5e-SRD-Subclasses.json` | 12 | 32.6 KB | done | all 12 |
+| 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
+| 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | done | all 287; only `name` is text |
 | 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | todo | batches |
 | 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | todo | batches |
 | 25 | `5e-SRD-Monsters.json` | 341 | 1.33 MB | todo | batches; largest file; nested `actions` etc. must be copied whole (see AGENT.md) |
@@ -37,6 +37,11 @@ Big files are done in batches; put the last finished `index` range in notes.
 
 | file | batch | first index | last index | commit |
 |------|-------|-------------|------------|--------|
+| Classes | Fighter | `fighter` | `fighter` | |
+| Subclasses | Fighter | `champion` | `champion` | |
+| Features | Fighter | `fighter-fighting-style` | `champion-survivor` | not contiguous: only Fighter and Champion records |
+| Levels | Fighter | `fighter-1` | `champion-18` | not contiguous: only Fighter and Champion records |
+| Classes, Subclasses, Features, Levels | other 11 classes | `barbarian` | `evoker-overchannel` | completes all four files |
 
 ## Note
 
