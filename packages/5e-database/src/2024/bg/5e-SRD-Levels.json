@@ -1,0 +1,1150 @@
+[
+  {
+    "index": "barbarian-1",
+    "name": "Варварин 1"
+  },
+  {
+    "index": "barbarian-2",
+    "name": "Варварин 2"
+  },
+  {
+    "index": "barbarian-3",
+    "name": "Варварин 3"
+  },
+  {
+    "index": "barbarian-4",
+    "name": "Варварин 4"
+  },
+  {
+    "index": "barbarian-5",
+    "name": "Варварин 5"
+  },
+  {
+    "index": "barbarian-6",
+    "name": "Варварин 6"
+  },
+  {
+    "index": "barbarian-7",
+    "name": "Варварин 7"
+  },
+  {
+    "index": "barbarian-8",
+    "name": "Варварин 8"
+  },
+  {
+    "index": "barbarian-9",
+    "name": "Варварин 9"
+  },
+  {
+    "index": "barbarian-10",
+    "name": "Варварин 10"
+  },
+  {
+    "index": "barbarian-11",
+    "name": "Варварин 11"
+  },
+  {
+    "index": "barbarian-12",
+    "name": "Варварин 12"
+  },
+  {
+    "index": "barbarian-13",
+    "name": "Варварин 13"
+  },
+  {
+    "index": "barbarian-14",
+    "name": "Варварин 14"
+  },
+  {
+    "index": "barbarian-15",
+    "name": "Варварин 15"
+  },
+  {
+    "index": "barbarian-16",
+    "name": "Варварин 16"
+  },
+  {
+    "index": "barbarian-17",
+    "name": "Варварин 17"
+  },
+  {
+    "index": "barbarian-18",
+    "name": "Варварин 18"
+  },
+  {
+    "index": "barbarian-19",
+    "name": "Варварин 19"
+  },
+  {
+    "index": "barbarian-20",
+    "name": "Варварин 20"
+  },
+  {
+    "index": "berserker-3",
+    "name": "Берсерк 3"
+  },
+  {
+    "index": "berserker-6",
+    "name": "Берсерк 6"
+  },
+  {
+    "index": "berserker-10",
+    "name": "Берсерк 10"
+  },
+  {
+    "index": "berserker-14",
+    "name": "Берсерк 14"
+  },
+  {
+    "index": "bard-1",
+    "name": "Бард 1"
+  },
+  {
+    "index": "bard-2",
+    "name": "Бард 2"
+  },
+  {
+    "index": "bard-3",
+    "name": "Бард 3"
+  },
+  {
+    "index": "bard-4",
+    "name": "Бард 4"
+  },
+  {
+    "index": "bard-5",
+    "name": "Бард 5"
+  },
+  {
+    "index": "bard-6",
+    "name": "Бард 6"
+  },
+  {
+    "index": "bard-7",
+    "name": "Бард 7"
+  },
+  {
+    "index": "bard-8",
+    "name": "Бард 8"
+  },
+  {
+    "index": "bard-9",
+    "name": "Бард 9"
+  },
+  {
+    "index": "bard-10",
+    "name": "Бард 10"
+  },
+  {
+    "index": "bard-11",
+    "name": "Бард 11"
+  },
+  {
+    "index": "bard-12",
+    "name": "Бард 12"
+  },
+  {
+    "index": "bard-13",
+    "name": "Бард 13"
+  },
+  {
+    "index": "bard-14",
+    "name": "Бард 14"
+  },
+  {
+    "index": "bard-15",
+    "name": "Бард 15"
+  },
+  {
+    "index": "bard-16",
+    "name": "Бард 16"
+  },
+  {
+    "index": "bard-17",
+    "name": "Бард 17"
+  },
+  {
+    "index": "bard-18",
+    "name": "Бард 18"
+  },
+  {
+    "index": "bard-19",
+    "name": "Бард 19"
+  },
+  {
+    "index": "bard-20",
+    "name": "Бард 20"
+  },
+  {
+    "index": "lore-3",
+    "name": "Знание 3"
+  },
+  {
+    "index": "lore-6",
+    "name": "Знание 6"
+  },
+  {
+    "index": "lore-14",
+    "name": "Знание 14"
+  },
+  {
+    "index": "cleric-1",
+    "name": "Жрец 1"
+  },
+  {
+    "index": "cleric-2",
+    "name": "Жрец 2"
+  },
+  {
+    "index": "cleric-3",
+    "name": "Жрец 3"
+  },
+  {
+    "index": "cleric-4",
+    "name": "Жрец 4"
+  },
+  {
+    "index": "cleric-5",
+    "name": "Жрец 5"
+  },
+  {
+    "index": "cleric-6",
+    "name": "Жрец 6"
+  },
+  {
+    "index": "cleric-7",
+    "name": "Жрец 7"
+  },
+  {
+    "index": "cleric-8",
+    "name": "Жрец 8"
+  },
+  {
+    "index": "cleric-9",
+    "name": "Жрец 9"
+  },
+  {
+    "index": "cleric-10",
+    "name": "Жрец 10"
+  },
+  {
+    "index": "cleric-11",
+    "name": "Жрец 11"
+  },
+  {
+    "index": "cleric-12",
+    "name": "Жрец 12"
+  },
+  {
+    "index": "cleric-13",
+    "name": "Жрец 13"
+  },
+  {
+    "index": "cleric-14",
+    "name": "Жрец 14"
+  },
+  {
+    "index": "cleric-15",
+    "name": "Жрец 15"
+  },
+  {
+    "index": "cleric-16",
+    "name": "Жрец 16"
+  },
+  {
+    "index": "cleric-17",
+    "name": "Жрец 17"
+  },
+  {
+    "index": "cleric-18",
+    "name": "Жрец 18"
+  },
+  {
+    "index": "cleric-19",
+    "name": "Жрец 19"
+  },
+  {
+    "index": "cleric-20",
+    "name": "Жрец 20"
+  },
+  {
+    "index": "life-3",
+    "name": "Живот 3"
+  },
+  {
+    "index": "life-6",
+    "name": "Живот 6"
+  },
+  {
+    "index": "life-17",
+    "name": "Живот 17"
+  },
+  {
+    "index": "druid-1",
+    "name": "Друид 1"
+  },
+  {
+    "index": "druid-2",
+    "name": "Друид 2"
+  },
+  {
+    "index": "druid-3",
+    "name": "Друид 3"
+  },
+  {
+    "index": "druid-4",
+    "name": "Друид 4"
+  },
+  {
+    "index": "druid-5",
+    "name": "Друид 5"
+  },
+  {
+    "index": "druid-6",
+    "name": "Друид 6"
+  },
+  {
+    "index": "druid-7",
+    "name": "Друид 7"
+  },
+  {
+    "index": "druid-8",
+    "name": "Друид 8"
+  },
+  {
+    "index": "druid-9",
+    "name": "Друид 9"
+  },
+  {
+    "index": "druid-10",
+    "name": "Друид 10"
+  },
+  {
+    "index": "druid-11",
+    "name": "Друид 11"
+  },
+  {
+    "index": "druid-12",
+    "name": "Друид 12"
+  },
+  {
+    "index": "druid-13",
+    "name": "Друид 13"
+  },
+  {
+    "index": "druid-14",
+    "name": "Друид 14"
+  },
+  {
+    "index": "druid-15",
+    "name": "Друид 15"
+  },
+  {
+    "index": "druid-16",
+    "name": "Друид 16"
+  },
+  {
+    "index": "druid-17",
+    "name": "Друид 17"
+  },
+  {
+    "index": "druid-18",
+    "name": "Друид 18"
+  },
+  {
+    "index": "druid-19",
+    "name": "Друид 19"
+  },
+  {
+    "index": "druid-20",
+    "name": "Друид 20"
+  },
+  {
+    "index": "land-3",
+    "name": "Земя 3"
+  },
+  {
+    "index": "land-6",
+    "name": "Земя 6"
+  },
+  {
+    "index": "land-10",
+    "name": "Земя 10"
+  },
+  {
+    "index": "land-14",
+    "name": "Земя 14"
+  },
+  {
+    "index": "fighter-1",
+    "name": "Воин 1"
+  },
+  {
+    "index": "fighter-2",
+    "name": "Воин 2"
+  },
+  {
+    "index": "fighter-3",
+    "name": "Воин 3"
+  },
+  {
+    "index": "fighter-4",
+    "name": "Воин 4"
+  },
+  {
+    "index": "fighter-5",
+    "name": "Воин 5"
+  },
+  {
+    "index": "fighter-6",
+    "name": "Воин 6"
+  },
+  {
+    "index": "fighter-7",
+    "name": "Воин 7"
+  },
+  {
+    "index": "fighter-8",
+    "name": "Воин 8"
+  },
+  {
+    "index": "fighter-9",
+    "name": "Воин 9"
+  },
+  {
+    "index": "fighter-10",
+    "name": "Воин 10"
+  },
+  {
+    "index": "fighter-11",
+    "name": "Воин 11"
+  },
+  {
+    "index": "fighter-12",
+    "name": "Воин 12"
+  },
+  {
+    "index": "fighter-13",
+    "name": "Воин 13"
+  },
+  {
+    "index": "fighter-14",
+    "name": "Воин 14"
+  },
+  {
+    "index": "fighter-15",
+    "name": "Воин 15"
+  },
+  {
+    "index": "fighter-16",
+    "name": "Воин 16"
+  },
+  {
+    "index": "fighter-17",
+    "name": "Воин 17"
+  },
+  {
+    "index": "fighter-18",
+    "name": "Воин 18"
+  },
+  {
+    "index": "fighter-19",
+    "name": "Воин 19"
+  },
+  {
+    "index": "fighter-20",
+    "name": "Воин 20"
+  },
+  {
+    "index": "champion-3",
+    "name": "Шампион 3"
+  },
+  {
+    "index": "champion-7",
+    "name": "Шампион 7"
+  },
+  {
+    "index": "champion-10",
+    "name": "Шампион 10"
+  },
+  {
+    "index": "champion-15",
+    "name": "Шампион 15"
+  },
+  {
+    "index": "champion-18",
+    "name": "Шампион 18"
+  },
+  {
+    "index": "monk-1",
+    "name": "Монах 1"
+  },
+  {
+    "index": "monk-2",
+    "name": "Монах 2"
+  },
+  {
+    "index": "monk-3",
+    "name": "Монах 3"
+  },
+  {
+    "index": "monk-4",
+    "name": "Монах 4"
+  },
+  {
+    "index": "monk-5",
+    "name": "Монах 5"
+  },
+  {
+    "index": "monk-6",
+    "name": "Монах 6"
+  },
+  {
+    "index": "monk-7",
+    "name": "Монах 7"
+  },
+  {
+    "index": "monk-8",
+    "name": "Монах 8"
+  },
+  {
+    "index": "monk-9",
+    "name": "Монах 9"
+  },
+  {
+    "index": "monk-10",
+    "name": "Монах 10"
+  },
+  {
+    "index": "monk-11",
+    "name": "Монах 11"
+  },
+  {
+    "index": "monk-12",
+    "name": "Монах 12"
+  },
+  {
+    "index": "monk-13",
+    "name": "Монах 13"
+  },
+  {
+    "index": "monk-14",
+    "name": "Монах 14"
+  },
+  {
+    "index": "monk-15",
+    "name": "Монах 15"
+  },
+  {
+    "index": "monk-16",
+    "name": "Монах 16"
+  },
+  {
+    "index": "monk-17",
+    "name": "Монах 17"
+  },
+  {
+    "index": "monk-18",
+    "name": "Монах 18"
+  },
+  {
+    "index": "monk-19",
+    "name": "Монах 19"
+  },
+  {
+    "index": "monk-20",
+    "name": "Монах 20"
+  },
+  {
+    "index": "open-hand-3",
+    "name": "Отворена длан 3"
+  },
+  {
+    "index": "open-hand-6",
+    "name": "Отворена длан 6"
+  },
+  {
+    "index": "open-hand-11",
+    "name": "Отворена длан 11"
+  },
+  {
+    "index": "open-hand-17",
+    "name": "Отворена длан 17"
+  },
+  {
+    "index": "paladin-1",
+    "name": "Паладин 1"
+  },
+  {
+    "index": "paladin-2",
+    "name": "Паладин 2"
+  },
+  {
+    "index": "paladin-3",
+    "name": "Паладин 3"
+  },
+  {
+    "index": "paladin-4",
+    "name": "Паладин 4"
+  },
+  {
+    "index": "paladin-5",
+    "name": "Паладин 5"
+  },
+  {
+    "index": "paladin-6",
+    "name": "Паладин 6"
+  },
+  {
+    "index": "paladin-7",
+    "name": "Паладин 7"
+  },
+  {
+    "index": "paladin-8",
+    "name": "Паладин 8"
+  },
+  {
+    "index": "paladin-9",
+    "name": "Паладин 9"
+  },
+  {
+    "index": "paladin-10",
+    "name": "Паладин 10"
+  },
+  {
+    "index": "paladin-11",
+    "name": "Паладин 11"
+  },
+  {
+    "index": "paladin-12",
+    "name": "Паладин 12"
+  },
+  {
+    "index": "paladin-13",
+    "name": "Паладин 13"
+  },
+  {
+    "index": "paladin-14",
+    "name": "Паладин 14"
+  },
+  {
+    "index": "paladin-15",
+    "name": "Паладин 15"
+  },
+  {
+    "index": "paladin-16",
+    "name": "Паладин 16"
+  },
+  {
+    "index": "paladin-17",
+    "name": "Паладин 17"
+  },
+  {
+    "index": "paladin-18",
+    "name": "Паладин 18"
+  },
+  {
+    "index": "paladin-19",
+    "name": "Паладин 19"
+  },
+  {
+    "index": "paladin-20",
+    "name": "Паладин 20"
+  },
+  {
+    "index": "devotion-3",
+    "name": "Преданост 3"
+  },
+  {
+    "index": "devotion-7",
+    "name": "Преданост 7"
+  },
+  {
+    "index": "devotion-15",
+    "name": "Преданост 15"
+  },
+  {
+    "index": "devotion-20",
+    "name": "Преданост 20"
+  },
+  {
+    "index": "ranger-1",
+    "name": "Следотърсач 1"
+  },
+  {
+    "index": "ranger-2",
+    "name": "Следотърсач 2"
+  },
+  {
+    "index": "ranger-3",
+    "name": "Следотърсач 3"
+  },
+  {
+    "index": "ranger-4",
+    "name": "Следотърсач 4"
+  },
+  {
+    "index": "ranger-5",
+    "name": "Следотърсач 5"
+  },
+  {
+    "index": "ranger-6",
+    "name": "Следотърсач 6"
+  },
+  {
+    "index": "ranger-7",
+    "name": "Следотърсач 7"
+  },
+  {
+    "index": "ranger-8",
+    "name": "Следотърсач 8"
+  },
+  {
+    "index": "ranger-9",
+    "name": "Следотърсач 9"
+  },
+  {
+    "index": "ranger-10",
+    "name": "Следотърсач 10"
+  },
+  {
+    "index": "ranger-11",
+    "name": "Следотърсач 11"
+  },
+  {
+    "index": "ranger-12",
+    "name": "Следотърсач 12"
+  },
+  {
+    "index": "ranger-13",
+    "name": "Следотърсач 13"
+  },
+  {
+    "index": "ranger-14",
+    "name": "Следотърсач 14"
+  },
+  {
+    "index": "ranger-15",
+    "name": "Следотърсач 15"
+  },
+  {
+    "index": "ranger-16",
+    "name": "Следотърсач 16"
+  },
+  {
+    "index": "ranger-17",
+    "name": "Следотърсач 17"
+  },
+  {
+    "index": "ranger-18",
+    "name": "Следотърсач 18"
+  },
+  {
+    "index": "ranger-19",
+    "name": "Следотърсач 19"
+  },
+  {
+    "index": "ranger-20",
+    "name": "Следотърсач 20"
+  },
+  {
+    "index": "hunter-3",
+    "name": "Ловец 3"
+  },
+  {
+    "index": "hunter-7",
+    "name": "Ловец 7"
+  },
+  {
+    "index": "hunter-11",
+    "name": "Ловец 11"
+  },
+  {
+    "index": "hunter-15",
+    "name": "Ловец 15"
+  },
+  {
+    "index": "rogue-1",
+    "name": "Мошеник 1"
+  },
+  {
+    "index": "rogue-2",
+    "name": "Мошеник 2"
+  },
+  {
+    "index": "rogue-3",
+    "name": "Мошеник 3"
+  },
+  {
+    "index": "rogue-4",
+    "name": "Мошеник 4"
+  },
+  {
+    "index": "rogue-5",
+    "name": "Мошеник 5"
+  },
+  {
+    "index": "rogue-6",
+    "name": "Мошеник 6"
+  },
+  {
+    "index": "rogue-7",
+    "name": "Мошеник 7"
+  },
+  {
+    "index": "rogue-8",
+    "name": "Мошеник 8"
+  },
+  {
+    "index": "rogue-9",
+    "name": "Мошеник 9"
+  },
+  {
+    "index": "rogue-10",
+    "name": "Мошеник 10"
+  },
+  {
+    "index": "rogue-11",
+    "name": "Мошеник 11"
+  },
+  {
+    "index": "rogue-12",
+    "name": "Мошеник 12"
+  },
+  {
+    "index": "rogue-13",
+    "name": "Мошеник 13"
+  },
+  {
+    "index": "rogue-14",
+    "name": "Мошеник 14"
+  },
+  {
+    "index": "rogue-15",
+    "name": "Мошеник 15"
+  },
+  {
+    "index": "rogue-16",
+    "name": "Мошеник 16"
+  },
+  {
+    "index": "rogue-17",
+    "name": "Мошеник 17"
+  },
+  {
+    "index": "rogue-18",
+    "name": "Мошеник 18"
+  },
+  {
+    "index": "rogue-19",
+    "name": "Мошеник 19"
+  },
+  {
+    "index": "rogue-20",
+    "name": "Мошеник 20"
+  },
+  {
+    "index": "thief-3",
+    "name": "Крадец 3"
+  },
+  {
+    "index": "thief-9",
+    "name": "Крадец 9"
+  },
+  {
+    "index": "thief-13",
+    "name": "Крадец 13"
+  },
+  {
+    "index": "thief-17",
+    "name": "Крадец 17"
+  },
+  {
+    "index": "sorcerer-1",
+    "name": "Чародей 1"
+  },
+  {
+    "index": "sorcerer-2",
+    "name": "Чародей 2"
+  },
+  {
+    "index": "sorcerer-3",
+    "name": "Чародей 3"
+  },
+  {
+    "index": "sorcerer-4",
+    "name": "Чародей 4"
+  },
+  {
+    "index": "sorcerer-5",
+    "name": "Чародей 5"
+  },
+  {
+    "index": "sorcerer-6",
+    "name": "Чародей 6"
+  },
+  {
+    "index": "sorcerer-7",
+    "name": "Чародей 7"
+  },
+  {
+    "index": "sorcerer-8",
+    "name": "Чародей 8"
+  },
+  {
+    "index": "sorcerer-9",
+    "name": "Чародей 9"
+  },
+  {
+    "index": "sorcerer-10",
+    "name": "Чародей 10"
+  },
+  {
+    "index": "sorcerer-11",
+    "name": "Чародей 11"
+  },
+  {
+    "index": "sorcerer-12",
+    "name": "Чародей 12"
+  },
+  {
+    "index": "sorcerer-13",
+    "name": "Чародей 13"
+  },
+  {
+    "index": "sorcerer-14",
+    "name": "Чародей 14"
+  },
+  {
+    "index": "sorcerer-15",
+    "name": "Чародей 15"
+  },
+  {
+    "index": "sorcerer-16",
+    "name": "Чародей 16"
+  },
+  {
+    "index": "sorcerer-17",
+    "name": "Чародей 17"
+  },
+  {
+    "index": "sorcerer-18",
+    "name": "Чародей 18"
+  },
+  {
+    "index": "sorcerer-19",
+    "name": "Чародей 19"
+  },
+  {
+    "index": "sorcerer-20",
+    "name": "Чародей 20"
+  },
+  {
+    "index": "draconic-sorcery-3",
+    "name": "Драконово чародейство 3"
+  },
+  {
+    "index": "draconic-sorcery-6",
+    "name": "Драконово чародейство 6"
+  },
+  {
+    "index": "draconic-sorcery-14",
+    "name": "Драконово чародейство 14"
+  },
+  {
+    "index": "draconic-sorcery-18",
+    "name": "Драконово чародейство 18"
+  },
+  {
+    "index": "warlock-1",
+    "name": "Чернокнижник 1"
+  },
+  {
+    "index": "warlock-2",
+    "name": "Чернокнижник 2"
+  },
+  {
+    "index": "warlock-3",
+    "name": "Чернокнижник 3"
+  },
+  {
+    "index": "warlock-4",
+    "name": "Чернокнижник 4"
+  },
+  {
+    "index": "warlock-5",
+    "name": "Чернокнижник 5"
+  },
+  {
+    "index": "warlock-6",
+    "name": "Чернокнижник 6"
+  },
+  {
+    "index": "warlock-7",
+    "name": "Чернокнижник 7"
+  },
+  {
+    "index": "warlock-8",
+    "name": "Чернокнижник 8"
+  },
+  {
+    "index": "warlock-9",
+    "name": "Чернокнижник 9"
+  },
+  {
+    "index": "warlock-10",
+    "name": "Чернокнижник 10"
+  },
+  {
+    "index": "warlock-11",
+    "name": "Чернокнижник 11"
+  },
+  {
+    "index": "warlock-12",
+    "name": "Чернокнижник 12"
+  },
+  {
+    "index": "warlock-13",
+    "name": "Чернокнижник 13"
+  },
+  {
+    "index": "warlock-14",
+    "name": "Чернокнижник 14"
+  },
+  {
+    "index": "warlock-15",
+    "name": "Чернокнижник 15"
+  },
+  {
+    "index": "warlock-16",
+    "name": "Чернокнижник 16"
+  },
+  {
+    "index": "warlock-17",
+    "name": "Чернокнижник 17"
+  },
+  {
+    "index": "warlock-18",
+    "name": "Чернокнижник 18"
+  },
+  {
+    "index": "warlock-19",
+    "name": "Чернокнижник 19"
+  },
+  {
+    "index": "warlock-20",
+    "name": "Чернокнижник 20"
+  },
+  {
+    "index": "fiend-patron-3",
+    "name": "Покровител Изчадие 3"
+  },
+  {
+    "index": "fiend-patron-6",
+    "name": "Покровител Изчадие 6"
+  },
+  {
+    "index": "fiend-patron-10",
+    "name": "Покровител Изчадие 10"
+  },
+  {
+    "index": "fiend-patron-14",
+    "name": "Покровител Изчадие 14"
+  },
+  {
+    "index": "wizard-1",
+    "name": "Магьосник 1"
+  },
+  {
+    "index": "wizard-2",
+    "name": "Магьосник 2"
+  },
+  {
+    "index": "wizard-3",
+    "name": "Магьосник 3"
+  },
+  {
+    "index": "wizard-4",
+    "name": "Магьосник 4"
+  },
+  {
+    "index": "wizard-5",
+    "name": "Магьосник 5"
+  },
+  {
+    "index": "wizard-6",
+    "name": "Магьосник 6"
+  },
+  {
+    "index": "wizard-7",
+    "name": "Магьосник 7"
+  },
+  {
+    "index": "wizard-8",
+    "name": "Магьосник 8"
+  },
+  {
+    "index": "wizard-9",
+    "name": "Магьосник 9"
+  },
+  {
+    "index": "wizard-10",
+    "name": "Магьосник 10"
+  },
+  {
+    "index": "wizard-11",
+    "name": "Магьосник 11"
+  },
+  {
+    "index": "wizard-12",
+    "name": "Магьосник 12"
+  },
+  {
+    "index": "wizard-13",
+    "name": "Магьосник 13"
+  },
+  {
+    "index": "wizard-14",
+    "name": "Магьосник 14"
+  },
+  {
+    "index": "wizard-15",
+    "name": "Магьосник 15"
+  },
+  {
+    "index": "wizard-16",
+    "name": "Магьосник 16"
+  },
+  {
+    "index": "wizard-17",
+    "name": "Магьосник 17"
+  },
+  {
+    "index": "wizard-18",
+    "name": "Магьосник 18"
+  },
+  {
+    "index": "wizard-19",
+    "name": "Магьосник 19"
+  },
+  {
+    "index": "wizard-20",
+    "name": "Магьосник 20"
+  },
+  {
+    "index": "evoker-3",
+    "name": "Въплътител 3"
+  },
+  {
+    "index": "evoker-6",
+    "name": "Въплътител 6"
+  },
+  {
+    "index": "evoker-10",
+    "name": "Въплътител 10"
+  },
+  {
+    "index": "evoker-14",
+    "name": "Въплътител 14"
+  }
+]

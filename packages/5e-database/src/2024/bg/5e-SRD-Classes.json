@@ -1,0 +1,3120 @@
+[
+  {
+    "index": "barbarian",
+    "name": "Варварин",
+    "primary_ability": {
+      "desc": "Сила",
+      "ability_scores": [
+        {
+          "index": "str",
+          "name": "STR",
+          "url": "/api/2024/ability-scores/str"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Боравене с животни, Атлетика, Сплашване, Природа, Възприятие или Оцеляване",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2024/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2024/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Голяма брадва, 4 Ръчни брадви, Комплект за изследовател и 15 ЗМ или (б) 75 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "greataxe",
+                    "name": "Greataxe",
+                    "url": "/api/2024/equipment/greataxe"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 4,
+                  "of": {
+                    "index": "handaxe",
+                    "name": "Handaxe",
+                    "url": "/api/2024/equipment/handaxe"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "explorers-pack",
+                    "name": "Explorer's Pack",
+                    "url": "/api/2024/equipment/explorers-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 15,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 75,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "bard",
+    "name": "Бард",
+    "primary_ability": {
+      "desc": "Харизма",
+      "ability_scores": [
+        {
+          "index": "cha",
+          "name": "CHA",
+          "url": "/api/2024/ability-scores/cha"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери произволни 3 умения",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2024/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2024/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2024/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2024/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2024/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2024/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-performance",
+                "name": "Skill: Performance",
+                "url": "/api/2024/proficiencies/skill-performance"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-sleight-of-hand",
+                "name": "Skill: Sleight of Hand",
+                "url": "/api/2024/proficiencies/skill-sleight-of-hand"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2024/proficiencies/skill-stealth"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2024/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "Три музикални инструмента по твой избор",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "bagpipes",
+                "name": "Bagpipes",
+                "url": "/api/2024/proficiencies/bagpipes"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "drum",
+                "name": "Drum",
+                "url": "/api/2024/proficiencies/drum"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "dulcimer",
+                "name": "Dulcimer",
+                "url": "/api/2024/proficiencies/dulcimer"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "flute",
+                "name": "Flute",
+                "url": "/api/2024/proficiencies/flute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "lute",
+                "name": "Lute",
+                "url": "/api/2024/proficiencies/lute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "lyre",
+                "name": "Lyre",
+                "url": "/api/2024/proficiencies/lyre"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "horn",
+                "name": "Horn",
+                "url": "/api/2024/proficiencies/horn"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "pan-flute",
+                "name": "Pan flute",
+                "url": "/api/2024/proficiencies/pan-flute"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "shawm",
+                "name": "Shawm",
+                "url": "/api/2024/proficiencies/shawm"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "viol",
+                "name": "Viol",
+                "url": "/api/2024/proficiencies/viol"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Кожена броня, 2 Кинжала, Музикален инструмент по твой избор, Комплект за артист и 19 ЗМ; или (б) 90 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "leather-armor",
+                    "name": "Leather Armor",
+                    "url": "/api/2024/equipment/leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "entertainers-pack",
+                    "name": "Entertainer's Pack",
+                    "url": "/api/2024/equipment/entertainers-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 19,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 90,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "multi_classing": {
+      "prerequisites": [
+        {
+          "ability_score": {
+            "index": "cha",
+            "name": "CHA",
+            "url": "/api/2024/ability-scores/cha"
+          },
+          "minimum_score": 13
+        }
+      ],
+      "proficiencies": [
+        {
+          "index": "light-armor",
+          "name": "Light Armor",
+          "url": "/api/2024/proficiencies/light-armor"
+        }
+      ],
+      "proficiency_choices": [
+        {
+          "desc": "умение",
+          "choose": 1,
+          "type": "proficiencies",
+          "from": {
+            "option_set_type": "options_array",
+            "options": [
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-acrobatics",
+                  "name": "Skill: Acrobatics",
+                  "url": "/api/2024/proficiencies/skill-acrobatics"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-animal-handling",
+                  "name": "Skill: Animal Handling",
+                  "url": "/api/2024/proficiencies/skill-animal-handling"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-arcana",
+                  "name": "Skill: Arcana",
+                  "url": "/api/2024/proficiencies/skill-arcana"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-athletics",
+                  "name": "Skill: Athletics",
+                  "url": "/api/2024/proficiencies/skill-athletics"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-deception",
+                  "name": "Skill: Deception",
+                  "url": "/api/2024/proficiencies/skill-deception"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-history",
+                  "name": "Skill: History",
+                  "url": "/api/2024/proficiencies/skill-history"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-insight",
+                  "name": "Skill: Insight",
+                  "url": "/api/2024/proficiencies/skill-insight"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-intimidation",
+                  "name": "Skill: Intimidation",
+                  "url": "/api/2024/proficiencies/skill-intimidation"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-investigation",
+                  "name": "Skill: Investigation",
+                  "url": "/api/2024/proficiencies/skill-investigation"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-medicine",
+                  "name": "Skill: Medicine",
+                  "url": "/api/2024/proficiencies/skill-medicine"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-nature",
+                  "name": "Skill: Nature",
+                  "url": "/api/2024/proficiencies/skill-nature"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-perception",
+                  "name": "Skill: Perception",
+                  "url": "/api/2024/proficiencies/skill-perception"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-performance",
+                  "name": "Skill: Performance",
+                  "url": "/api/2024/proficiencies/skill-performance"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-persuasion",
+                  "name": "Skill: Persuasion",
+                  "url": "/api/2024/proficiencies/skill-persuasion"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-religion",
+                  "name": "Skill: Religion",
+                  "url": "/api/2024/proficiencies/skill-religion"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-sleight-of-hand",
+                  "name": "Skill: Sleight of Hand",
+                  "url": "/api/2024/proficiencies/skill-sleight-of-hand"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-stealth",
+                  "name": "Skill: Stealth",
+                  "url": "/api/2024/proficiencies/skill-stealth"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "skill-survival",
+                  "name": "Skill: Survival",
+                  "url": "/api/2024/proficiencies/skill-survival"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desc": "музикален инструмент",
+          "choose": 1,
+          "type": "proficiencies",
+          "from": {
+            "option_set_type": "options_array",
+            "options": [
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "bagpipes",
+                  "name": "Bagpipes",
+                  "url": "/api/2024/proficiencies/bagpipes"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "drum",
+                  "name": "Drum",
+                  "url": "/api/2024/proficiencies/drum"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "dulcimer",
+                  "name": "Dulcimer",
+                  "url": "/api/2024/proficiencies/dulcimer"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "flute",
+                  "name": "Flute",
+                  "url": "/api/2024/proficiencies/flute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "lute",
+                  "name": "Lute",
+                  "url": "/api/2024/proficiencies/lute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "lyre",
+                  "name": "Lyre",
+                  "url": "/api/2024/proficiencies/lyre"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "horn",
+                  "name": "Horn",
+                  "url": "/api/2024/proficiencies/horn"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "pan-flute",
+                  "name": "Pan flute",
+                  "url": "/api/2024/proficiencies/pan-flute"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "shawm",
+                  "name": "Shawm",
+                  "url": "/api/2024/proficiencies/shawm"
+                }
+              },
+              {
+                "option_type": "reference",
+                "item": {
+                  "index": "viol",
+                  "name": "Viol",
+                  "url": "/api/2024/proficiencies/viol"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2024/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш две магийки по свой избор от списъка със заклинания на Барда. Препоръчват се Танцуващи светлини и Злобна подигравка.",
+            "Всеки път, когато получиш ниво на Бард, можеш да замениш една от магийките си с друга магийка по свой избор от списъка със заклинания на Барда.",
+            "Когато достигнеш нива на Бард 4 и 10, научаваш още една магийка по свой избор от списъка със заклинания на Барда, както е показано в колоната Магийки на таблицата Способности на Барда."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Барда показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери четири заклинания от ниво 1 от списъка със заклинания на Барда. Препоръчват се Омайване на личност, Цветна вълна, Нестройни шепоти и Лечебно слово.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Бард, както е показано в колоната Подготвени заклинания на таблицата Способности на Барда. Всеки път, когато този брой се увеличи, избери допълнителни заклинания от списъка със заклинания на Барда, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Бард от ниво 3, списъкът ти с подготвени заклинания може да включва шест заклинания от ниво 1 и 2 в произволна комбинация.",
+            "Ако друга способност на Барда ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Барда за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато получиш ниво на Бард, можеш да замениш едно заклинание от списъка си с друго заклинание на Барда, за което имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Харизмата е заклинателната ти характеристика за заклинанията на Барда."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Музикален инструмент като Заклинателен фокус за заклинанията си на Бард."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "cleric",
+    "name": "Жрец",
+    "primary_ability": {
+      "desc": "Мъдрост",
+      "ability_scores": [
+        {
+          "index": "wis",
+          "name": "WIS",
+          "url": "/api/2024/ability-scores/wis"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: История, Проницателност, Медицина, Убеждаване или Религия",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2024/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Верижна риза, Щит, Боздуган, Свещен символ, Комплект за свещеник и 7 ЗМ; или (б) 110 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "chain-shirt",
+                    "name": "Chain Shirt",
+                    "url": "/api/2024/equipment/chain-shirt"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shield",
+                    "name": "Shield",
+                    "url": "/api/2024/equipment/shield"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "mace",
+                    "name": "Mace",
+                    "url": "/api/2024/equipment/mace"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "holy-symbols",
+                    "name": "Holy Symbols",
+                    "url": "/api/2024/equipment-categories/holy-symbols"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "priests-pack",
+                    "name": "Priest's Pack",
+                    "url": "/api/2024/equipment/priests-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 7,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 110,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2024/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш три магийки по свой избор от списъка със заклинания на Жреца. Препоръчват се Напътствие, Свещен пламък и Тауматургия.",
+            "Всеки път, когато получиш ниво на Жрец, можеш да замениш една от магийките си с друга магийка по свой избор от списъка със заклинания на Жреца.",
+            "Когато достигнеш нива на Жрец 4 и 10, можеш да научиш още една магийка по свой избор от списъка със заклинания на Жреца, както е показано в колоната Магийки на таблицата Способности на Жреца."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Жреца показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери четири заклинания от ниво 1 от списъка със заклинания на Жреца. Препоръчват се Благословия, Лекуване на рани, Насочващ лъч и Щит на вярата.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Жрец, както е показано в колоната Подготвени заклинания на таблицата Способности на Жреца. Всеки път, когато този брой се увеличи, избери допълнителни заклинания от списъка със заклинания на Жреца, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Жрец от ниво 3, списъкът ти с подготвени заклинания може да включва шест заклинания от ниво 1 и 2 в произволна комбинация.",
+            "Ако друга способност на Жреца ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Жреца за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато завършиш Дълга почивка, можеш да промениш списъка си с подготвени заклинания, като замениш което и да е от тях с други заклинания на Жреца, за които имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Мъдростта е заклинателната ти характеристика за заклинанията на Жреца."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Свещен символ като Заклинателен фокус за заклинанията си на Жрец."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "druid",
+    "name": "Друид",
+    "primary_ability": {
+      "desc": "Мъдрост",
+      "ability_scores": [
+        {
+          "index": "wis",
+          "name": "WIS",
+          "url": "/api/2024/ability-scores/wis"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Тайнознание, Боравене с животни, Проницателност, Медицина, Природа, Възприятие, Религия или Оцеляване",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2024/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2024/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2024/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2024/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Кожена броня, Щит, Сърп, Друидски фокус (Тояга), Комплект за изследовател, Билкарски комплект и 9 ЗМ; или (а) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "leather-armor",
+                    "name": "Leather Armor",
+                    "url": "/api/2024/equipment/leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shield",
+                    "name": "Shield",
+                    "url": "/api/2024/equipment/shield"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "sickle",
+                    "name": "Sickle",
+                    "url": "/api/2024/equipment/sickle"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quarterstaff",
+                    "name": "Quarterstaff",
+                    "url": "/api/2024/equipment/quarterstaff"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "explorers-pack",
+                    "name": "Explorer's Pack",
+                    "url": "/api/2024/equipment/explorers-pack"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "herbalism-kit",
+                    "name": "Herbalism Kit",
+                    "url": "/api/2024/equipment/herbalism-kit"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 9,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2024/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш две магийки по свой избор от списъка със заклинания на Друида. Препоръчват се Друидство и Създаване на пламък.",
+            "Всеки път, когато получиш ниво на Друид, можеш да замениш една от магийките си с друга магийка по свой избор от списъка със заклинания на Друида.",
+            "Когато достигнеш нива на Друид 4 и 10, научаваш още една магийка по свой избор от списъка със заклинания на Друида, както е показано в колоната Магийки на таблицата Способности на Друида."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Друида показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери четири заклинания от ниво 1 от списъка със заклинания на Друида. Препоръчват се Приятелство с животни, Лекуване на рани, Вълшебен огън и Гръмовна вълна.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Друид, както е показано в колоната Подготвени заклинания на таблицата Способности на Друида. Всеки път, когато този брой се увеличи, избери допълнителни заклинания от списъка със заклинания на Друида, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Друид от ниво 3, списъкът ти с подготвени заклинания може да включва шест заклинания от ниво 1 и 2 в произволна комбинация.",
+            "Ако друга способност на Друида ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Друида за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато завършиш Дълга почивка, можеш да промениш списъка си с подготвени заклинания, като замениш което и да е от тях с други заклинания на Друида, за които имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Мъдростта е заклинателната ти характеристика за заклинанията на Друида."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Друидски фокус като Заклинателен фокус за заклинанията си на Друид."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "fighter",
+    "name": "Воин",
+    "primary_ability": {
+      "desc": "Сила или Ловкост",
+      "ability_score_options": {
+        "choose": 1,
+        "type": "ability_scores",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "str",
+                "name": "STR",
+                "url": "/api/2024/ability-scores/str"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "dex",
+                "name": "DEX",
+                "url": "/api/2024/ability-scores/dex"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Акробатика, Боравене с животни, Атлетика, История, Проницателност, Сплашване, Убеждаване, Възприятие или Оцеляване",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2024/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2024/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2024/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Ризница, Голям меч, Боен цеп, 8 Мятащи копия, Комплект за подземия и 4 ЗМ; (б) Обкована кожена броня, Ятаган, Къс меч, Дълъг лък, 20 Стрели, Колчан, Комплект за подземия и 11 ЗМ; или (в) 155 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "chain-mail",
+                    "name": "Chain Mail",
+                    "url": "/api/2024/equipment/chain-mail"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "greatsword",
+                    "name": "Greatsword",
+                    "url": "/api/2024/equipment/greatsword"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "flail",
+                    "name": "Flail",
+                    "url": "/api/2024/equipment/flail"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 8,
+                  "of": {
+                    "index": "javelin",
+                    "name": "Javelin",
+                    "url": "/api/2024/equipment/javelin"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "dungeoneer-pack",
+                    "name": "Dungeoneer's Pack",
+                    "url": "/api/2024/equipment/dungeoneer-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 4,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "studded-leather-armor",
+                    "name": "Studded Leather Armor",
+                    "url": "/api/2024/equipment/studded-leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "scimitar",
+                    "name": "Scimitar",
+                    "url": "/api/2024/equipment/scimitar"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortsword",
+                    "name": "Shortsword",
+                    "url": "/api/2024/equipment/shortsword"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "longbow",
+                    "name": "Longbow",
+                    "url": "/api/2024/equipment/longbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrows",
+                    "name": "Arrows",
+                    "url": "/api/2024/equipment/arrows"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quiver",
+                    "name": "Quiver",
+                    "url": "/api/2024/equipment/quiver"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "dungeoneer-pack",
+                    "name": "Dungeoneer's Pack",
+                    "url": "/api/2024/equipment/dungeoneer-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 11,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 155,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "monk",
+    "name": "Монах",
+    "primary_ability": {
+      "desc": "Ловкост и Мъдрост",
+      "ability_scores": [
+        {
+          "index": "dex",
+          "name": "DEX",
+          "url": "/api/2024/ability-scores/dex"
+        },
+        {
+          "index": "wis",
+          "name": "WIS",
+          "url": "/api/2024/ability-scores/wis"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Акробатика, Атлетика, История, Проницателност, Религия или Промъкване",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2024/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2024/proficiencies/skill-stealth"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "desc": "Избери един вид занаятчийски инструменти или един музикален инструмент",
+        "type": "proficiencies",
+        "choose": 1,
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "занаятчийски инструменти",
+                "type": "proficiencies",
+                "choose": 1,
+                "from": {
+                  "option_set_type": "options_array",
+                  "options": [
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "alchemists-supplies",
+                        "name": "Alchemist's Supplies",
+                        "url": "/api/2024/proficiencies/alchemists-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "brewers-supplies",
+                        "name": "Brewer's Supplies",
+                        "url": "/api/2024/proficiencies/brewers-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "tool-calligraphers-supplies",
+                        "name": "Tool: Calligrapher's Supplies",
+                        "url": "/api/2024/proficiencies/tool-calligraphers-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "carpenters-tools",
+                        "name": "Carpenter's Tools",
+                        "url": "/api/2024/proficiencies/tool-carpenters-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cartographers-tools",
+                        "name": "Cartographer's Tools",
+                        "url": "/api/2024/proficiencies/tool-cartographers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cobblers-tools",
+                        "name": "Cobbler's Tools",
+                        "url": "/api/2024/proficiencies/tool-cobblers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "cooks-utensils",
+                        "name": "Cook's Utensils",
+                        "url": "/api/2024/proficiencies/tool-cooks-utensils"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "glassblowers-tools",
+                        "name": "Glassblower's Tools",
+                        "url": "/api/2024/proficiencies/tool-glassblowers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "jewelers-tools",
+                        "name": "Jeweler's Tools",
+                        "url": "/api/2024/proficiencies/tool-jewelers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "leatherworkers-tools",
+                        "name": "Leatherworker's Tools",
+                        "url": "/api/2024/proficiencies/tool-leatherworkers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "masons-tools",
+                        "name": "Mason's Tools",
+                        "url": "/api/2024/proficiencies/tool-masons-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "painters-supplies",
+                        "name": "Painter's Supplies",
+                        "url": "/api/2024/proficiencies/tool-painters-supplies"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "potters-tools",
+                        "name": "Potter's Tools",
+                        "url": "/api/2024/proficiencies/tool-potters-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "smiths-tools",
+                        "name": "Smith's Tools",
+                        "url": "/api/2024/proficiencies/tool-smiths-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "tinkers-tools",
+                        "name": "Tinker's Tools",
+                        "url": "/api/2024/proficiencies/tool-tinkers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "weavers-tools",
+                        "name": "Weaver's Tools",
+                        "url": "/api/2024/proficiencies/tool-weavers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "woodcarvers-tools",
+                        "name": "Woodcarver's Tools",
+                        "url": "/api/2024/proficiencies/tool-woodcarvers-tools"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "disguise-kit",
+                        "name": "Disguise Kit",
+                        "url": "/api/2024/proficiencies/tool-disguise-kit"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "forgery-kit",
+                        "name": "Forgery Kit",
+                        "url": "/api/2024/proficiencies/tool-forgery-kit"
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "option_type": "choice",
+              "choice": {
+                "desc": "музикален инструмент",
+                "type": "proficiencies",
+                "choose": 1,
+                "from": {
+                  "option_set_type": "options_array",
+                  "options": [
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "bagpipes",
+                        "name": "Bagpipes",
+                        "url": "/api/2024/proficiencies/bagpipes"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "drum",
+                        "name": "Drum",
+                        "url": "/api/2024/proficiencies/drum"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "dulcimer",
+                        "name": "Dulcimer",
+                        "url": "/api/2024/proficiencies/dulcimer"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "flute",
+                        "name": "Flute",
+                        "url": "/api/2024/proficiencies/flute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "lute",
+                        "name": "Lute",
+                        "url": "/api/2024/proficiencies/lute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "lyre",
+                        "name": "Lyre",
+                        "url": "/api/2024/proficiencies/lyre"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "horn",
+                        "name": "Horn",
+                        "url": "/api/2024/proficiencies/horn"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "pan-flute",
+                        "name": "Pan flute",
+                        "url": "/api/2024/proficiencies/pan-flute"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "shawm",
+                        "name": "Shawm",
+                        "url": "/api/2024/proficiencies/shawm"
+                      }
+                    },
+                    {
+                      "option_type": "reference",
+                      "item": {
+                        "index": "viol",
+                        "name": "Viol",
+                        "url": "/api/2024/proficiencies/viol"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Копие, 5 Кинжала, Занаятчийски инструменти или Музикален инструмент, избрани за владеенето на инструменти по-горе, Комплект за изследовател и 11 ЗМ; или (б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "spear",
+                    "name": "Spear",
+                    "url": "/api/2024/equipment/spear"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 5,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "choice",
+                  "choice": {
+                    "desc": "Занаятчийски инструменти или Музикален инструмент",
+                    "choose": 1,
+                    "type": "equipment",
+                    "from": {
+                      "option_set_type": "options_array",
+                      "options": [
+                        {
+                          "option_type": "choice",
+                          "choice": {
+                            "desc": "Занаятчийски инструменти",
+                            "choose": 1,
+                            "type": "equipment",
+                            "from": {
+                              "option_set_type": "equipment_category",
+                              "equipment_category": {
+                                "index": "artisans-tools",
+                                "name": "Artisan's Tools",
+                                "url": "/api/2024/equipment-categories/artisans-tools"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "option_type": "choice",
+                          "choice": {
+                            "desc": "Музикален инструмент",
+                            "choose": 1,
+                            "type": "equipment",
+                            "from": {
+                              "option_set_type": "equipment_category",
+                              "equipment_category": {
+                                "index": "musical-instruments",
+                                "name": "Musical Instruments",
+                                "url": "/api/2024/equipment-categories/musical-instruments"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "explorers-pack",
+                    "name": "Explorer's Pack",
+                    "url": "/api/2024/equipment/explorers-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 11,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "paladin",
+    "name": "Паладин",
+    "primary_ability": {
+      "desc": "Сила и Харизма",
+      "ability_scores": [
+        {
+          "index": "str",
+          "name": "STR",
+          "url": "/api/2024/ability-scores/str"
+        },
+        {
+          "index": "cha",
+          "name": "CHA",
+          "url": "/api/2024/ability-scores/cha"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Атлетика, Проницателност, Сплашване, Медицина, Убеждаване или Религия",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2024/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Ризница, Щит, Дълъг меч, 6 Мятащи копия, Свещен символ, Комплект за свещеник и 9 ЗМ; или (б) 150 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "chain-mail",
+                    "name": "Chain Mail",
+                    "url": "/api/2024/equipment/chain-mail"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shield",
+                    "name": "Shield",
+                    "url": "/api/2024/equipment/shield"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "longsword",
+                    "name": "Longsword",
+                    "url": "/api/2024/equipment/longsword"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 6,
+                  "of": {
+                    "index": "javelin",
+                    "name": "Javelin",
+                    "url": "/api/2024/equipment/javelin"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "holy-symbols",
+                    "name": "Holy Symbols",
+                    "url": "/api/2024/equipment-categories/holy-symbols"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "priests-pack",
+                    "name": "Priest's Pack",
+                    "url": "/api/2024/equipment/priests-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 9,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 150,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2024/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Паладина показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери две заклинания на Паладина от ниво 1. Препоръчват се Героизъм и Изгарящо наказание.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Паладин, както е показано в колоната Подготвени заклинания на таблицата Способности на Паладина. Всеки път, когато този брой се увеличи, избери допълнителни заклинания на Паладина, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата Способности на Паладина. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Паладин от ниво 5, списъкът ти с подготвени заклинания може да включва шест заклинания на Паладина от ниво 1 или 2 в произволна комбинация.",
+            "Ако друга способност на Паладина ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Паладина за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато завършиш Дълга почивка, можеш да замениш едно заклинание от списъка си с друго заклинание на Паладина, за което имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Харизмата е заклинателната ти характеристика за заклинанията на Паладина."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Свещен символ като Заклинателен фокус за заклинанията си на Паладин."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "ranger",
+    "name": "Следотърсач",
+    "primary_ability": {
+      "desc": "Ловкост и Мъдрост",
+      "ability_scores": [
+        {
+          "index": "dex",
+          "name": "DEX",
+          "url": "/api/2024/ability-scores/dex"
+        },
+        {
+          "index": "wis",
+          "name": "WIS",
+          "url": "/api/2024/ability-scores/wis"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 3: Боравене с животни, Атлетика, Проницателност, Разследване, Природа, Възприятие, Промъкване или Оцеляване",
+        "choose": 3,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-animal-handling",
+                "name": "Skill: Animal Handling",
+                "url": "/api/2024/proficiencies/skill-animal-handling"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2024/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2024/proficiencies/skill-stealth"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-survival",
+                "name": "Skill: Survival",
+                "url": "/api/2024/proficiencies/skill-survival"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Обкована кожена броня, Ятаган, Къс меч, Дълъг лък, 20 Стрели, Колчан, Друидски фокус (клонка имел), Комплект за изследовател и 7 ЗМ; или (б) 150 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "studded-leather-armor",
+                    "name": "Studded Leather Armor",
+                    "url": "/api/2024/equipment/studded-leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "scimitar",
+                    "name": "Scimitar",
+                    "url": "/api/2024/equipment/scimitar"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortsword",
+                    "name": "Shortsword",
+                    "url": "/api/2024/equipment/shortsword"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "longbow",
+                    "name": "Longbow",
+                    "url": "/api/2024/equipment/longbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrows",
+                    "name": "Arrows",
+                    "url": "/api/2024/equipment/arrows"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quiver",
+                    "name": "Quiver",
+                    "url": "/api/2024/equipment/quiver"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "sprig-of-mistletoe",
+                    "name": "Sprig of Mistletoe",
+                    "url": "/api/2024/equipment/sprig-of-mistletoe"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "explorers-pack",
+                    "name": "Explorer's Pack",
+                    "url": "/api/2024/equipment/explorers-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 7,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 150,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "wis",
+        "name": "WIS",
+        "url": "/api/2024/ability-scores/wis"
+      },
+      "info": [
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Следотърсача показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери две заклинания на Следотърсача от ниво 1. Препоръчват се Лекуване на рани и Оплитащ удар.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Следотърсач, както е показано в колоната Подготвени заклинания на таблицата Способности на Следотърсача. Всеки път, когато този брой се увеличи, избери допълнителни заклинания на Следотърсача, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата Способности на Следотърсача. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Следотърсач от ниво 5, списъкът ти с подготвени заклинания може да включва шест заклинания на Следотърсача от ниво 1 или 2 в произволна комбинация.",
+            "Ако друга способност на Следотърсача ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Следотърсача за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато завършиш Дълга почивка, можеш да замениш едно заклинание от списъка си с друго заклинание на Следотърсача, за което имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Мъдростта е заклинателната ти характеристика за заклинанията на Следотърсача."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Друидски фокус като Заклинателен фокус за заклинанията си на Следотърсач."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "rogue",
+    "name": "Мошеник",
+    "primary_ability": {
+      "desc": "Ловкост",
+      "ability_scores": [
+        {
+          "index": "dex",
+          "name": "DEX",
+          "url": "/api/2024/ability-scores/dex"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 4: Акробатика, Атлетика, Измама, Проницателност, Сплашване, Разследване, Възприятие, Убеждаване, Бързи ръце или Промъкване",
+        "choose": 4,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-acrobatics",
+                "name": "Skill: Acrobatics",
+                "url": "/api/2024/proficiencies/skill-acrobatics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-athletics",
+                "name": "Skill: Athletics",
+                "url": "/api/2024/proficiencies/skill-athletics"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2024/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2024/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-perception",
+                "name": "Skill: Perception",
+                "url": "/api/2024/proficiencies/skill-perception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-sleight-of-hand",
+                "name": "Skill: Sleight of Hand",
+                "url": "/api/2024/proficiencies/skill-sleight-of-hand"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-stealth",
+                "name": "Skill: Stealth",
+                "url": "/api/2024/proficiencies/skill-stealth"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Кожена броня, 2 Кинжала, Къс меч, Къс лък, 20 Стрели, Колчан, Крадешки инструменти, Комплект за обирджия и 8 ЗМ; (б) 100 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "leather-armor",
+                    "name": "Leather Armor",
+                    "url": "/api/2024/equipment/leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortsword",
+                    "name": "Shortsword",
+                    "url": "/api/2024/equipment/shortsword"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortbow",
+                    "name": "Shortbow",
+                    "url": "/api/2024/equipment/shortbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrows",
+                    "name": "Arrows",
+                    "url": "/api/2024/equipment/arrows"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quiver",
+                    "name": "Quiver",
+                    "url": "/api/2024/equipment/quiver"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "thieves-tools",
+                    "name": "Thieves' Tools",
+                    "url": "/api/2024/equipment/thieves-tools"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "burglars-pack",
+                    "name": "Burglar's Pack",
+                    "url": "/api/2024/equipment/burglars-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 8,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 100,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "sorcerer",
+    "name": "Чародей",
+    "primary_ability": {
+      "desc": "Харизма",
+      "ability_scores": [
+        {
+          "index": "cha",
+          "name": "CHA",
+          "url": "/api/2024/ability-scores/cha"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Тайнознание, Измама, Проницателност, Сплашване, Убеждаване или Религия",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2024/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2024/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-persuasion",
+                "name": "Skill: Persuasion",
+                "url": "/api/2024/proficiencies/skill-persuasion"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Копие, 2 Кинжала, Тайнствен фокус (кристал), Комплект за подземия и 28 ЗМ; или (б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "spear",
+                    "name": "Spear",
+                    "url": "/api/2024/equipment/spear"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crystal",
+                    "name": "Crystal",
+                    "url": "/api/2024/equipment/crystal"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "dungeoneer-pack",
+                    "name": "Dungeoneer's Pack",
+                    "url": "/api/2024/equipment/dungeoneer-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 28,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2024/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш четири магийки на Чародея по свой избор. Препоръчват се Светлина, Фокусничество, Шокова хватка и Чародейски изблик. Всеки път, когато получиш ниво на Чародей, можеш да замениш една от магийките си от тази способност с друга магийка на Чародея по свой избор.",
+            "Когато достигнеш нива на Чародей 4 и 10, научаваш още една магийка на Чародея по свой избор, както е показано в колоната Магийки на таблицата Способности на Чародея."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Чародея показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки за заклинания, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери две заклинания на Чародея от ниво 1. Препоръчват се Горящи ръце и Откриване на магия.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Чародей, както е показано в колоната Подготвени заклинания на таблицата Способности на Чародея. Всеки път, когато този брой се увеличи, избери допълнителни заклинания на Чародея, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата Способности на Чародея. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Чародей от ниво 3, списъкът ти с подготвени заклинания може да включва шест заклинания от ниво 1 или 2 в произволна комбинация.",
+            "Ако друга способност на Чародея ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Чародея за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато получиш ниво на Чародей, можеш да замениш едно заклинание от списъка си с друго заклинание на Чародея, за което имаш клетки за заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Харизмата е заклинателната ти характеристика за заклинанията на Чародея."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Тайнствен фокус като Заклинателен фокус за заклинанията си на Чародей."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "warlock",
+    "name": "Чернокнижник",
+    "primary_ability": {
+      "desc": "Харизма",
+      "ability_scores": [
+        {
+          "index": "cha",
+          "name": "CHA",
+          "url": "/api/2024/ability-scores/cha"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2 от: Тайнознание, Измама, История, Сплашване, Разследване, Природа или Религия",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2024/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-deception",
+                "name": "Skill: Deception",
+                "url": "/api/2024/proficiencies/skill-deception"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-intimidation",
+                "name": "Skill: Intimidation",
+                "url": "/api/2024/proficiencies/skill-intimidation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2024/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) Кожена броня, Сърп, 2 Кинжала, Тайнствен фокус (кълбо), Книга, Комплект за учен и 15 ЗМ; или (б) 100 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "leather-armor",
+                    "name": "Leather Armor",
+                    "url": "/api/2024/equipment/leather-armor"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "sickle",
+                    "name": "Sickle",
+                    "url": "/api/2024/equipment/sickle"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "orb",
+                    "name": "Orb",
+                    "url": "/api/2024/equipment/orb"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "book",
+                    "name": "Book",
+                    "url": "/api/2024/equipment/book"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "scholars-pack",
+                    "name": "Scholar's Pack",
+                    "url": "/api/2024/equipment/scholars-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 15,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 100,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "cha",
+        "name": "CHA",
+        "url": "/api/2024/ability-scores/cha"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш две магийки на Чернокнижника по свой избор. Препоръчват се Зловещ взрив и Фокусничество. Всеки път, когато получиш ниво на Чернокнижник, можеш да замениш една от магийките си от тази способност с друга магийка на Чернокнижника по свой избор.",
+            "Когато достигнеш нива на Чернокнижник 4 и 10, научаваш още една магийка на Чернокнижника по свой избор, както е показано в колоната Магийки на таблицата Способности на Чернокнижника."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата на Чернокнижника показва колко клетки за заклинания имаш, за да изричаш заклинанията си на Чернокнижник от ниво 1-5. Таблицата показва и нивото на тези клетки, които са все от едно и също ниво. Възстановяваш всички изразходвани клетки за заклинания от Пактова магия, когато завършиш Кратка или Дълга почивка.",
+            "Например, когато си Чернокнижник от ниво 5, имаш две клетки за заклинания от ниво 3. За да изречеш заклинанието от ниво 1 Омайване на личност, трябва да изразходваш една от тези клетки и го изричаш като заклинание от ниво 3."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. Като начало избери две заклинания на Чернокнижника от ниво 1. Препоръчват се Омайване на личност и Проклятие.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Чернокнижник, както е показано в колоната Подготвени заклинания на таблицата Способности на Чернокнижника. Всеки път, когато този брой се увеличи, избери допълнителни заклинания на Чернокнижника, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата. Избраните заклинания трябва да са от ниво, не по-високо от посоченото в колоната Ниво на клетката на таблицата за твоето ниво. Например, когато достигнеш ниво 6, научаваш ново заклинание на Чернокнижника, което може да е от ниво 1-3.",
+            "Ако друга способност на Чернокнижника ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Чернокнижника за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато получиш ниво на Чернокнижник, можеш да замениш едно заклинание от списъка си с друго заклинание на Чернокнижника от допустимо ниво."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Харизмата е заклинателната ти характеристика за заклинанията на Чернокнижника."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Тайнствен фокус като Заклинателен фокус за заклинанията си на Чернокнижник."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "index": "wizard",
+    "name": "Магьосник",
+    "primary_ability": {
+      "desc": "Интелект",
+      "ability_scores": [
+        {
+          "index": "int",
+          "name": "INT",
+          "url": "/api/2024/ability-scores/int"
+        }
+      ]
+    },
+    "proficiency_choices": [
+      {
+        "desc": "Избери 2: Тайнознание, История, Проницателност, Разследване, Медицина, Природа или Религия",
+        "choose": 2,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-arcana",
+                "name": "Skill: Arcana",
+                "url": "/api/2024/proficiencies/skill-arcana"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-history",
+                "name": "Skill: History",
+                "url": "/api/2024/proficiencies/skill-history"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-insight",
+                "name": "Skill: Insight",
+                "url": "/api/2024/proficiencies/skill-insight"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-investigation",
+                "name": "Skill: Investigation",
+                "url": "/api/2024/proficiencies/skill-investigation"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-medicine",
+                "name": "Skill: Medicine",
+                "url": "/api/2024/proficiencies/skill-medicine"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-nature",
+                "name": "Skill: Nature",
+                "url": "/api/2024/proficiencies/skill-nature"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "skill-religion",
+                "name": "Skill: Religion",
+                "url": "/api/2024/proficiencies/skill-religion"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "starting_equipment_options": [
+      {
+        "desc": "(а) 2 Кинжала, Тайнствен фокус (Тояга), Роба, Книга със заклинания, Комплект за учен и 5 ЗМ; или (б) 55 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quarterstaff",
+                    "name": "Quarterstaff",
+                    "url": "/api/2024/equipment/quarterstaff"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "robe",
+                    "name": "Robe",
+                    "url": "/api/2024/equipment/robe"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "spellbook",
+                    "name": "Spellbook",
+                    "url": "/api/2024/equipment/spellbook"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "scholars-pack",
+                    "name": "Scholar's Pack",
+                    "url": "/api/2024/equipment/scholars-pack"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 5,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 55,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ],
+    "spellcasting": {
+      "level": 1,
+      "spellcasting_ability": {
+        "index": "int",
+        "name": "INT",
+        "url": "/api/2024/ability-scores/int"
+      },
+      "info": [
+        {
+          "name": "Магийки",
+          "desc": [
+            "Знаеш три магийки на Магьосника по свой избор. Препоръчват се Светлина, Магическа ръка и Лъч на скреж. Всеки път, когато завършиш Дълга почивка, можеш да замениш една от магийките си от тази способност с друга магийка на Магьосника по свой избор.",
+            "Когато достигнеш нива на Магьосник 4 и 10, научаваш още една магийка на Магьосника по свой избор, както е показано в колоната Магийки на таблицата Способности на Магьосника."
+          ]
+        },
+        {
+          "name": "Клетки за заклинания",
+          "desc": [
+            "Таблицата Способности на Магьосника показва колко клетки за заклинания имаш, за да изричаш заклинанията си от ниво 1+. Възстановяваш всички изразходвани клетки, когато завършиш Дълга почивка."
+          ]
+        },
+        {
+          "name": "Подготвени заклинания от ниво 1+",
+          "desc": [
+            "Подготвяш списъка със заклинания от ниво 1+, които можеш да изричаш с тази способност. За целта избери две заклинания от ниво четири от книгата си със заклинания. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания.",
+            "Броят на заклинанията в списъка ти се увеличава, докато получаваш нива на Магьосник, както е показано в колоната Подготвени заклинания на таблицата Способности на Магьосника. Всеки път, когато този брой се увеличи, избери допълнителни заклинания на Магьосника, докато броят на заклинанията в списъка ти не стане равен на числото в таблицата. Избраните заклинания трябва да са от ниво, за което имаш клетки за заклинания. Например, ако си Магьосник от ниво 3, списъкът ти с подготвени заклинания може да включва шест заклинания от ниво 1 и 2 в произволна комбинация, избрани от книгата ти със заклинания.",
+            "Ако друга способност на Магьосника ти дава заклинания, които винаги имаш подготвени, тези заклинания не се броят към броя заклинания, които можеш да подготвиш с тази способност, но иначе се смятат за заклинания на Магьосника за теб."
+          ]
+        },
+        {
+          "name": "Смяна на подготвените заклинания",
+          "desc": [
+            "Всеки път, когато завършиш Дълга почивка, можеш да промениш списъка си с подготвени заклинания, като замениш което и да е от тях със заклинания от книгата си със заклинания."
+          ]
+        },
+        {
+          "name": "Заклинателна характеристика",
+          "desc": [
+            "Интелектът е заклинателната ти характеристика за заклинанията на Магьосника."
+          ]
+        },
+        {
+          "name": "Заклинателен фокус",
+          "desc": [
+            "Можеш да използваш Тайнствен фокус като Заклинателен фокус за заклинанията си на Магьосник."
+          ]
+        }
+      ]
+    }
+  }
+]
