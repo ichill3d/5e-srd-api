@@ -400,3 +400,24 @@ New recurring terms found while translating. Format: `EN | BG suggestion | index
 | Navigator's Tools | Навигаторски инструменти | |
 | Dice, Dragonchess, Playing Cards, Three-Dragon Ante | Зарове, Драконов шах, Карти за игра, Залог на трите дракона | gaming sets |
 | Bagpipes, Drum, Dulcimer, Flute, Lute, Lyre, Horn, Pan flute, Shawm, Viol | Гайда, Барабан, Цимбал, Флейта, Лютня, Лира, Рог, Панова флейта, Шалмей, Виола | musical instruments |
+
+### Traits (proposed)
+
+| EN | BG | note |
+|----|----|------|
+| trait (species) | черта | "this trait" → "тази черта" |
+| Breath Weapon | Дихателно оръжие | |
+| Cone / Line (area of effect) | Конус / Линия | "15-foot Cone" → "Конус от 15 фута" |
+| Damage Resistance: X | Устойчивост на щети: X | X as a noun: Киселина, Студ, Огън, Мълния, Отрова, Некротични |
+| Draconic Ancestry / Draconic Flight | Драконов произход / Драконов полет | Draconic Ancestors table → Драконови прародители |
+| Cloud / Fire / Frost / Hill / Stone / Storm Giant | Облачен / Огнен / Леден / Хълмов / Каменен / Бурен великан | |
+| Hit Point maximum | максимум на Точки живот | "Максимумът ти на Точки живот" |
+| character level | ниво на персонажа | |
+| carrying capacity | товароносимост | |
+| Origin feat | талант за Произход | |
+| Tiny clockwork device | Мъничко часовниково устройство | |
+| AC 5, 1 HP | КЗ 5, 1 ТЖ | |
+| trait names | Прилив на адреналин, Храбър, Джуджешка устойчивост, Джуджешка якост, Феен произход, Гномска хитрост, Полуръстска пъргавина, Изострени сетива, Голяма форма, Късмет, Вроден промъквач, Неземно присъствие, Мощно телосложение, Неумолима издръжливост, Находчив, Умел, Каменна вещина, Транс, Многостранен | |
+| Cantrip Versatility / Movement Speed Increase | Гъвкавост на магийките / Увеличена скорост на движение | |
+
+Spell names added for Spells: Chill Touch → Смразяващо докосване, Darkness → Мрак, False Life → Фалшив живот, Hellish Rebuke → Адски укор, Longstrider → Дълга крачка, Mending → Поправяне, Minor Illusion → Малка илюзия, Pass without Trace → Безследно преминаване, Poison Spray → Отровна пръска, Ray of Enfeeblement → Лъч на немощта.
