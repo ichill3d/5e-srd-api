@@ -29,7 +29,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
 | 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | done | all 287; only `name` is text |
 | 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | todo | batches |
-| 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | todo | batches |
+| 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | in progress | `name`, `casting_time`, `range`, `duration` done for all 339; `description`/`higher_level`/`material` in batches (~30 KB of English each, ~8 batches); `heal_at_slot_level` ("+ MOD"), `components`, `attack_type`, `dc`, `area_of_effect` left out as codes. English quirks mirrored: "the spells ends" (animal-friendship), "ends it turn", "Monsters." with period, leading spaces, `animate-objects` stat block crammed into `higher_level` |
 | 25 | `5e-SRD-Monsters.json` | 341 | 1.33 MB | todo | batches; largest file; nested `actions` etc. must be copied whole (see AGENT.md) |
 | | **total** | **2029** | **3.19 MB** | | |
 
@@ -42,6 +42,8 @@ Big files are done in batches; put the last finished `index` range in notes.
 | Features | Fighter | `fighter-fighting-style` | `champion-survivor` | not contiguous: only Fighter and Champion records |
 | Levels | Fighter | `fighter-1` | `champion-18` | not contiguous: only Fighter and Champion records |
 | Classes, Subclasses, Features, Levels | other 11 classes | `barbarian` | `evoker-overchannel` | completes all four files |
+| Spells | names + short fields | `acid-arrow` | `zone-of-truth` | `name`, `casting_time`, `range`, `duration` only |
+| Spells | text 1 | `acid-arrow` | `charm-monster` | 40 spells, ~27 KB |
 
 ## Note
 

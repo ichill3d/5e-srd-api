@@ -448,3 +448,29 @@ All 182 item names are in `bg/5e-SRD-Equipment.json`; the ones most worth a seco
 | extreme cold | силен студ | |
 | Gameplay Toolbox | „Инструментариум за играта“ | chapter name |
 | Malnutrition / dehydration | „Недохранване“ / обезводняване | |
+
+### Spells (proposed)
+
+All 339 spell names are in `bg/5e-SRD-Spells.json` (they reuse every name already proposed above). Rules wording used in spell text:
+
+| EN | BG | note |
+|----|----|------|
+| within range | в обхвата | |
+| for the duration / until the spell ends | за времетраенето / докато заклинанието не приключи | |
+| for each spell slot level above N | за всяко ниво на клетката за заклинание над N | `higher_level` |
+| Cantrip Upgrade | Подобряване на магийката | |
+| ranged / melee spell attack | атака със заклинание от разстояние / в близък бой | |
+| spell save DC / spell attack modifier | КТ на спасителното хвърляне срещу заклинанията ти / модификатор за атака със заклинание | |
+| spellcasting ability modifier | модификатор на заклинателната характеристика | |
+| taking X damage on a failed save or half as much damage on a successful one | като получава X щети при неуспешно спасително хвърляне или половината от тези щети при успешно | |
+| Sphere / Cube / Cylinder / Emanation | Сфера / Куб / Цилиндър / Излъчване | "5-foot-radius Sphere" → "Сфера с радиус 5 фута" |
+| Difficult Terrain | Труден терен | |
+| Death Saving Throws | Спасителни хвърляния срещу смърт | |
+| Challenge Rating | Степен на опасност (СО) | |
+| Astral / Ethereal Plane | Астрален / Етерен план | |
+| Aberration, Beast, Celestial, Construct, Elemental, Fey, Plant | Аберация, Звяр, Небесен, Конструкт, Елементал, Фея, Растение | creature types |
+| Friendly / Indifferent / Hostile | Дружелюбен / Безразличен / Враждебен | attitudes |
+| casting time / range / duration values | Действие, Бонус действие, Реакция, …; Себе си, Докосване, Видимост, Специален, Неограничен; Мигновено, до 1 минута, Докато не бъде разсеяно | |
+| Overgrowth / Enrichment (Plant Growth) | Буен растеж / Обогатяване | |
+| Stat block lines | Хвърляне за атака в близък бой: …, обсег 5 фута. Попадение: … | first used in `animate-objects`; reuse in Monsters |
+| Bane / Dream | Злощастие / Съновидение | renamed to avoid clashes with Hex (Проклятие) and Sleep (Сън) |
