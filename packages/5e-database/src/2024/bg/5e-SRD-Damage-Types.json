@@ -1,0 +1,67 @@
+[
+  {
+    "index": "acid",
+    "name": "Киселинни",
+    "description": "Разяждащи течности, храносмилателни ензими"
+  },
+  {
+    "index": "bludgeoning",
+    "name": "Ударни",
+    "description": "Тъпи предмети, стискане, падане"
+  },
+  {
+    "index": "cold",
+    "name": "Ледени",
+    "description": "Ледена вода, смразяващи пориви"
+  },
+  {
+    "index": "fire",
+    "name": "Огнени",
+    "description": "Пламъци, непоносима горещина"
+  },
+  {
+    "index": "force",
+    "name": "Силови",
+    "description": "Чиста магическа енергия"
+  },
+  {
+    "index": "lightning",
+    "name": "Електрически",
+    "description": "Електричество"
+  },
+  {
+    "index": "necrotic",
+    "name": "Некротични",
+    "description": "Енергия, изсмукваща живота"
+  },
+  {
+    "index": "piercing",
+    "name": "Пробождащи",
+    "description": "Зъби, пробождащи предмети"
+  },
+  {
+    "index": "poison",
+    "name": "Отровни",
+    "description": "Токсичен газ, животинска отрова"
+  },
+  {
+    "index": "psychic",
+    "name": "Психически",
+    "description": "Енергия, раздираща ума"
+  },
+  {
+    "index": "radiant",
+    "name": "Сияйни",
+    "description": "Свещена енергия, изгаряща радиация"
+  },
+  {
+    "index": "slashing",
+    "name": "Режещи",
+    "description": "Нокти, режещи предмети"
+  },
+  {
+    "index": "thunder",
+    "name": "Гръмови",
+    "description": "Разтърсващ звук"
+  }
+]

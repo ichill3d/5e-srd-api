@@ -1,0 +1,38 @@
+[
+  {
+    "index": "str",
+    "name": "СИЛ",
+    "full_name": "Сила",
+    "description": "Физическа мощ"
+  },
+  {
+    "index": "dex",
+    "name": "ЛОВ",
+    "full_name": "Ловкост",
+    "description": "Пъргавина, рефлекси и равновесие"
+  },
+  {
+    "index": "con",
+    "name": "ИЗД",
+    "full_name": "Издръжливост",
+    "description": "Здраве и издръжливост"
+  },
+  {
+    "index": "int",
+    "name": "ИНТ",
+    "full_name": "Интелект",
+    "description": "Разсъдък и памет"
+  },
+  {
+    "index": "wis",
+    "name": "МЪД",
+    "full_name": "Мъдрост",
+    "description": "Наблюдателност и душевна устойчивост"
+  },
+  {
+    "index": "cha",
+    "name": "ХАР",
+    "full_name": "Харизма",
+    "description": "Самоувереност, осанка и обаяние"
+  }
+]

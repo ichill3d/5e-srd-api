@@ -1,0 +1,42 @@
+[
+  {
+    "index": "abjuration",
+    "name": "Ограждане",
+    "description": "Предотвратява или обръща вредни ефекти"
+  },
+  {
+    "index": "conjuration",
+    "name": "Призоваване",
+    "description": "Пренася същества или предмети"
+  },
+  {
+    "index": "divination",
+    "name": "Прорицание",
+    "description": "Разкрива информация"
+  },
+  {
+    "index": "enchantment",
+    "name": "Омагьосване",
+    "description": "Влияе на умовете"
+  },
+  {
+    "index": "evocation",
+    "name": "Въплъщение",
+    "description": "Насочва енергия, за да създаде ефекти, които често са разрушителни"
+  },
+  {
+    "index": "illusion",
+    "name": "Илюзия",
+    "description": "Заблуждава ума или сетивата"
+  },
+  {
+    "index": "necromancy",
+    "name": "Некромантия",
+    "description": "Управлява живота и смъртта"
+  },
+  {
+    "index": "transmutation",
+    "name": "Преобразуване",
+    "description": "Преобразува същества или предмети"
+  }
+]
