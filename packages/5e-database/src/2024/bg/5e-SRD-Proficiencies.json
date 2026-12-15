@@ -1,0 +1,298 @@
+[
+  {
+    "index": "light-armor",
+    "name": "Лека броня"
+  },
+  {
+    "index": "medium-armor",
+    "name": "Средна броня"
+  },
+  {
+    "index": "heavy-armor",
+    "name": "Тежка броня"
+  },
+  {
+    "index": "all-armor",
+    "name": "Всякаква броня"
+  },
+  {
+    "index": "shields",
+    "name": "Щитове"
+  },
+  {
+    "index": "simple-weapons",
+    "name": "Прости оръжия"
+  },
+  {
+    "index": "martial-weapons",
+    "name": "Бойни оръжия"
+  },
+  {
+    "index": "longswords",
+    "name": "Дълги мечове"
+  },
+  {
+    "index": "rapiers",
+    "name": "Рапири"
+  },
+  {
+    "index": "scimitars",
+    "name": "Ятагани"
+  },
+  {
+    "index": "shortswords",
+    "name": "Къси мечове"
+  },
+  {
+    "index": "whips",
+    "name": "Камшици"
+  },
+  {
+    "index": "hand-crossbows",
+    "name": "Ръчни арбалети"
+  },
+  {
+    "index": "skill-acrobatics",
+    "name": "Умение: Акробатика"
+  },
+  {
+    "index": "skill-animal-handling",
+    "name": "Умение: Боравене с животни"
+  },
+  {
+    "index": "skill-arcana",
+    "name": "Умение: Тайнознание"
+  },
+  {
+    "index": "skill-athletics",
+    "name": "Умение: Атлетика"
+  },
+  {
+    "index": "skill-deception",
+    "name": "Умение: Измама"
+  },
+  {
+    "index": "skill-history",
+    "name": "Умение: История"
+  },
+  {
+    "index": "skill-insight",
+    "name": "Умение: Проницателност"
+  },
+  {
+    "index": "skill-intimidation",
+    "name": "Умение: Сплашване"
+  },
+  {
+    "index": "skill-investigation",
+    "name": "Умение: Разследване"
+  },
+  {
+    "index": "skill-medicine",
+    "name": "Умение: Медицина"
+  },
+  {
+    "index": "skill-nature",
+    "name": "Умение: Природа"
+  },
+  {
+    "index": "skill-perception",
+    "name": "Умение: Възприятие"
+  },
+  {
+    "index": "skill-performance",
+    "name": "Умение: Артистичност"
+  },
+  {
+    "index": "skill-persuasion",
+    "name": "Умение: Убеждаване"
+  },
+  {
+    "index": "skill-religion",
+    "name": "Умение: Религия"
+  },
+  {
+    "index": "skill-sleight-of-hand",
+    "name": "Умение: Бързи ръце"
+  },
+  {
+    "index": "skill-stealth",
+    "name": "Умение: Промъкване"
+  },
+  {
+    "index": "skill-survival",
+    "name": "Умение: Оцеляване"
+  },
+  {
+    "index": "alchemists-supplies",
+    "name": "Алхимични принадлежности"
+  },
+  {
+    "index": "brewers-supplies",
+    "name": "Пиварски принадлежности"
+  },
+  {
+    "index": "tool-calligraphers-supplies",
+    "name": "Инструмент: Калиграфски принадлежности"
+  },
+  {
+    "index": "carpenters-tools",
+    "name": "Дърводелски инструменти"
+  },
+  {
+    "index": "cartographers-tools",
+    "name": "Картографски инструменти"
+  },
+  {
+    "index": "cobblers-tools",
+    "name": "Обущарски инструменти"
+  },
+  {
+    "index": "cooks-utensils",
+    "name": "Готварски прибори"
+  },
+  {
+    "index": "glassblowers-tools",
+    "name": "Стъкларски инструменти"
+  },
+  {
+    "index": "jewelers-tools",
+    "name": "Бижутерски инструменти"
+  },
+  {
+    "index": "leatherworkers-tools",
+    "name": "Кожарски инструменти"
+  },
+  {
+    "index": "masons-tools",
+    "name": "Зидарски инструменти"
+  },
+  {
+    "index": "painters-supplies",
+    "name": "Художнически принадлежности"
+  },
+  {
+    "index": "potters-tools",
+    "name": "Грънчарски инструменти"
+  },
+  {
+    "index": "smiths-tools",
+    "name": "Ковашки инструменти"
+  },
+  {
+    "index": "tinkers-tools",
+    "name": "Калайджийски инструменти"
+  },
+  {
+    "index": "weavers-tools",
+    "name": "Тъкачески инструменти"
+  },
+  {
+    "index": "woodcarvers-tools",
+    "name": "Резбарски инструменти"
+  },
+  {
+    "index": "disguise-kit",
+    "name": "Комплект за дегизиране"
+  },
+  {
+    "index": "forgery-kit",
+    "name": "Комплект за фалшифициране"
+  },
+  {
+    "index": "tool-dice",
+    "name": "Инструмент: Зарове"
+  },
+  {
+    "index": "tool-dragonchess",
+    "name": "Инструмент: Драконов шах"
+  },
+  {
+    "index": "tool-playing-cards",
+    "name": "Инструмент: Карти за игра"
+  },
+  {
+    "index": "tool-navigators-tools",
+    "name": "Инструмент: Навигаторски инструменти"
+  },
+  {
+    "index": "tool-poisoners-kit",
+    "name": "Инструмент: Отровителски комплект"
+  },
+  {
+    "index": "tool-thieves-tools",
+    "name": "Инструмент: Крадешки инструменти"
+  },
+  {
+    "index": "tool-three-dragon-ante",
+    "name": "Инструмент: Залог на трите дракона"
+  },
+  {
+    "index": "saving-throw-str",
+    "name": "Спасително хвърляне: СИЛ"
+  },
+  {
+    "index": "saving-throw-dex",
+    "name": "Спасително хвърляне: ЛОВ"
+  },
+  {
+    "index": "saving-throw-con",
+    "name": "Спасително хвърляне: ИЗД"
+  },
+  {
+    "index": "saving-throw-int",
+    "name": "Спасително хвърляне: ИНТ"
+  },
+  {
+    "index": "saving-throw-wis",
+    "name": "Спасително хвърляне: МЪД"
+  },
+  {
+    "index": "saving-throw-cha",
+    "name": "Спасително хвърляне: ХАР"
+  },
+  {
+    "index": "bagpipes",
+    "name": "Гайда"
+  },
+  {
+    "index": "drum",
+    "name": "Барабан"
+  },
+  {
+    "index": "dulcimer",
+    "name": "Цимбал"
+  },
+  {
+    "index": "flute",
+    "name": "Флейта"
+  },
+  {
+    "index": "lute",
+    "name": "Лютня"
+  },
+  {
+    "index": "lyre",
+    "name": "Лира"
+  },
+  {
+    "index": "horn",
+    "name": "Рог"
+  },
+  {
+    "index": "pan-flute",
+    "name": "Панова флейта"
+  },
+  {
+    "index": "shawm",
+    "name": "Шалмей"
+  },
+  {
+    "index": "viol",
+    "name": "Виола"
+  },
+  {
+    "index": "herbalism-kit",
+    "name": "Билкарски комплект"
+  }
+]

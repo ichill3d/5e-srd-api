@@ -385,3 +385,18 @@ New recurring terms found while translating. Format: `EN | BG suggestion | index
 | equipment categories (Adventuring Gear, Equipment Packs, Gaming Sets, Potions, Rings, Staffs, Wands, Wondrous Items …) | Снаряжение за приключения, Комплекти снаряжение, Игрални комплекти, Отвари, Пръстени, Жезли, Пръчици, Чудодейни предмети … | Equipment-Categories | see the file for all 30 |
 | Calligrapher's Supplies, Parchment, Crowbar, Pouch, Traveler's Clothes, Healer's Kit | Калиграфски принадлежности, Пергамент, Лост, Кесия, Пътнически дрехи, Лечителски комплект | Backgrounds | Equipment names, check in Equipment |
 | poison names | see `bg/5e-SRD-Poisons.json` | Poisons | e.g. Assassin's Blood → Кръв на убиеца, Purple Worm Poison → Отрова от лилав червей |
+
+### Proficiencies (proposed)
+
+| EN | BG | note |
+|----|----|------|
+| Skill: X / Tool: X / Saving Throw: X | Умение: X / Инструмент: X / Спасително хвърляне: X | X from bg Skills / Ability-Scores (СИЛ, ЛОВ…) |
+| All armor | Всякаква броня | |
+| Longswords, Rapiers, Scimitars, Shortswords, Whips, Hand crossbows | Дълги мечове, Рапири, Ятагани, Къси мечове, Камшици, Ръчни арбалети | weapon names, check in Equipment |
+| Alchemist's / Brewer's / Painter's Supplies | Алхимични / Пиварски / Художнически принадлежности | |
+| Carpenter's, Cartographer's, Cobbler's, Glassblower's, Jeweler's, Leatherworker's, Mason's, Potter's, Smith's, Tinker's, Weaver's, Woodcarver's Tools | Дърводелски, Картографски, Обущарски, Стъкларски, Бижутерски, Кожарски, Зидарски, Грънчарски, Ковашки, Калайджийски, Тъкачески, Резбарски инструменти | |
+| Cook's Utensils | Готварски прибори | |
+| Disguise Kit / Forgery Kit | Комплект за дегизиране / Комплект за фалшифициране | |
+| Navigator's Tools | Навигаторски инструменти | |
+| Dice, Dragonchess, Playing Cards, Three-Dragon Ante | Зарове, Драконов шах, Карти за игра, Залог на трите дракона | gaming sets |
+| Bagpipes, Drum, Dulcimer, Flute, Lute, Lyre, Horn, Pan flute, Shawm, Viol | Гайда, Барабан, Цимбал, Флейта, Лютня, Лира, Рог, Панова флейта, Шалмей, Виола | musical instruments |

@@ -20,7 +20,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 12 | `5e-SRD-Subspecies.json` | 24 | 16.6 KB | done | only `name`; `traits` are references |
 | 13 | `5e-SRD-Backgrounds.json` | 4 | 15.8 KB | done | `name`, `equipment_options[].desc`, `proficiency_choices[].desc`; `feat.note` and item `note` sit inside references, left in English |
 | 14 | `5e-SRD-Feats.json` | 17 | 9.7 KB | done | `type` and `prerequisites.feature_named` left in English (O8 / code) |
-| 15 | `5e-SRD-Proficiencies.json` | 74 | 34.5 KB | todo |  |
+| 15 | `5e-SRD-Proficiencies.json` | 74 | 34.5 KB | done | only `name`; prefixes "Skill:"/"Tool:"/"Saving Throw:" → "Умение:"/"Инструмент:"/"Спасително хвърляне:", reusing bg Skills and ability abbreviations; `type` left in English (O8) |
 | 16 | `5e-SRD-Traits.json` | 68 | 54.9 KB | todo |  |
 | 17 | `5e-SRD-Poisons.json` | 14 | 6.1 KB | done | `type` left in English (O8) |
 | 18 | `5e-SRD-Equipment.json` | 182 | 195.4 KB | todo | batches |
