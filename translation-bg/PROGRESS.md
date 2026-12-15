@@ -28,7 +28,7 @@ Big files are done in batches; put the last finished `index` range in notes.
 | 20 | `5e-SRD-Subclasses.json` | 12 | 32.6 KB | done | all 12 |
 | 21 | `5e-SRD-Features.json` | 232 | 184.5 KB | done | all 232 |
 | 22 | `5e-SRD-Levels.json` | 287 | 194.9 KB | done | all 287; only `name` is text |
-| 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | in progress | `name` and `limited-to` done for all 277; `desc` (whole array, `desc[0]` = item-type line) in batches of ~30 KB, ~7 batches; `rarity` left in English (O8), `equipment_category`/`variants` are references and left out. English quirk mirrored: `ammunition-1` text says "a bonus" without +1 |
+| 23 | `5e-SRD-Magic-Items.json` | 277 | 323.2 KB | done | all 277: `name`, `limited-to`, `desc` (whole array, `desc[0]` = item-type line; 7 text batches); `rarity` left in English (O8), `equipment_category`/`variants` are references and left out. English quirks mirrored: `ammunition-1` text says "a bonus" without +1; `ring-of-spell-storing` "1d6 1 levels" (missing operator) kept as is. Square areas written "N на N" (number check flags `bag-of-beans`, `bag-of-holding`, `oil-of-slipperiness` on purpose) |
 | 24 | `5e-SRD-Spells.json` | 339 | 528.1 KB | done | all 339: `name`, `casting_time`, `range`, `duration`, `description`, `higher_level`, `material` (9 text batches); `heal_at_slot_level` ("+ MOD"), `components`, `attack_type`, `dc`, `area_of_effect` left out as codes. English quirks mirrored: "the spells ends" (animal-friendship), "ends it turn", "Monsters." with period, "Fiendwhich" (find-steed), "On failed save", leading spaces, `animate-objects` stat block crammed into `higher_level` (same for `giant-insect`, `summon-dragon`), `telekinesis` description cut off mid-sentence ("such as manipulating a simple tool,"), `spiritual-weapon` "every slot level", hyphens used as dashes, `teleport`/`reincarnate` tables flattened into text. Not mirrored: `wall-of-stone` typo "10-footby-20-foot" (written normally). Square areas ("N-foot square", "1 mile square") rendered "N на N", so the number check flags `control-water`, `elementalism`, `freezing-sphere`, `mirage-arcane`, `move-earth` on purpose |
 | 25 | `5e-SRD-Monsters.json` | 341 | 1.33 MB | todo | batches; largest file; nested `actions` etc. must be copied whole (see AGENT.md) |
 | | **total** | **2029** | **3.19 MB** | | |
@@ -54,6 +54,12 @@ Big files are done in batches; put the last finished `index` range in notes.
 | Spells | text 9 | `water-walk` | `zone-of-truth` | 8 spells, ~8 KB |
 | Magic-Items | names + limited-to | `adamantine-armor` | `wings-of-flying` | `name`, `limited-to` only |
 | Magic-Items | text 1 | `adamantine-armor` | `crystal-ball-of-telepathy` | 55 items, ~29 KB |
+| Magic-Items | text 2 | `crystal-ball-of-true-seeing` | `gauntlets-of-ogre-power` | 34 items, ~29 KB |
+| Magic-Items | text 3 | `gem-of-brightness` | `mace-of-disruption` | 35 items, ~29 KB |
+| Magic-Items | text 4 | `mace-of-smiting` | `potion-of-longevity` | 42 items, ~29 KB; Avatar of Death stat block |
+| Magic-Items | text 5 | `potion-of-mind-reading` | `shield-of-missile-attraction` | 51 items, ~29 KB |
+| Magic-Items | text 6 | `shield-of-the-cavalier` | `wand-of-fireballs` | 39 items, ~29 KB |
+| Magic-Items | text 7 | `wand-of-lightning-bolts` | `wings-of-flying` | 21 items, ~10 KB |
 
 ## Note
 

@@ -533,3 +533,18 @@ All 277 item names are in `bg/5e-SRD-Magic-Items.json`. Patterns and terms:
 | Bag of Tricks beasts; Treant, Shrieker Fungi, Bulette, Mummy, Mummy Lord; Water/Fire/Air Elemental | Невестулка, Гигантски плъх, Язовец … Тигър; Треант, Пищящи гъби, Булет, Мумия, Мумия-владетел; Воден/Огнен/Въздушен елементал | check all against Monsters later |
 | giant kinds: hill, frost, stone, fire, cloud, storm | хълмов, леден, каменен, огнен, облачен, бурен | |
 | duergar | дуергар | |
+| Dexterity (in running text) | Ловкост | not "Сръчност"; Sleight of Hand → Бързи ръце (Skills) |
+| Primordial dialects Auran / Terran / Ignan / Aquan | Ауран / Теран / Игнан / Акуан | `ring-of-elemental-command` |
+| Elemental Plane of Air | Елементалният план на въздуха | |
+| Lightly Obscured | Леко затъмнен | pairs with Силно затъмнен |
+| NPC | НИП (неигрален персонаж) | `mysterious-deck` |
+| XP / PB (stat block CR line) | ОО / БВ | Avatar of Death; reuse in Monsters |
+| stat block head: size + type, alignment | *Среден Немъртъв, Неутрално зъл* | Avatar of Death; reuse in Monsters |
+| ability rows in stat blocks | СИЛ / ЛОВ / ИЗД / ИНТ / МЪД / ХАР | from Ability-Scores |
+| Traits / Actions (stat block headings) | Черти / Действия | |
+| Incorporeal Movement | Безплътно движение | |
+| Retributive Strike | Възмездителен удар | staffs of power / the magi |
+| Regaining Charges | Възстановяване на заряди | |
+| Charge Cost (table head) | Цена в заряди | |
+| Mysterious Deck cards | Равновесие, Комета, Тъмница, Евриала, Съдби, Пламъци, Глупак, Скъпоценен камък, Шут, Ключ, Рицар, Луна, Загадка, Мошеник, Разорение, Мъдрец, Череп, Звезда, Слънце, Нокти, Трон, Пустота | |
+| golems: clay, flesh, iron, stone | Глинен, Голем от плът, Железен, Каменен | check against Monsters later |
