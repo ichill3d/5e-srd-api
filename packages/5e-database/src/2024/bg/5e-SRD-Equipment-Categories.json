@@ -1,0 +1,122 @@
+[
+  {
+    "index": "adventuring-gear",
+    "name": "Снаряжение за приключения"
+  },
+  {
+    "index": "ammunition",
+    "name": "Боеприпаси"
+  },
+  {
+    "index": "arcane-foci",
+    "name": "Тайнствени фокуси"
+  },
+  {
+    "index": "armor",
+    "name": "Броня"
+  },
+  {
+    "index": "artisans-tools",
+    "name": "Занаятчийски инструменти"
+  },
+  {
+    "index": "druidic-foci",
+    "name": "Друидски фокуси"
+  },
+  {
+    "index": "equipment-packs",
+    "name": "Комплекти снаряжение"
+  },
+  {
+    "index": "gaming-sets",
+    "name": "Игрални комплекти"
+  },
+  {
+    "index": "heavy-armor",
+    "name": "Тежка броня"
+  },
+  {
+    "index": "holy-symbols",
+    "name": "Свещени символи"
+  },
+  {
+    "index": "light-armor",
+    "name": "Лека броня"
+  },
+  {
+    "index": "martial-weapons",
+    "name": "Бойни оръжия"
+  },
+  {
+    "index": "martial-melee-weapons",
+    "name": "Бойни оръжия за близък бой"
+  },
+  {
+    "index": "martial-ranged-weapons",
+    "name": "Бойни оръжия за далечен бой"
+  },
+  {
+    "index": "medium-armor",
+    "name": "Средна броня"
+  },
+  {
+    "index": "melee-weapons",
+    "name": "Оръжия за близък бой"
+  },
+  {
+    "index": "musical-instruments",
+    "name": "Музикални инструменти"
+  },
+  {
+    "index": "other-tools",
+    "name": "Други инструменти"
+  },
+  {
+    "index": "potions",
+    "name": "Отвари"
+  },
+  {
+    "index": "ranged-weapons",
+    "name": "Оръжия за далечен бой"
+  },
+  {
+    "index": "rings",
+    "name": "Пръстени"
+  },
+  {
+    "index": "shields",
+    "name": "Щитове"
+  },
+  {
+    "index": "simple-melee-weapons",
+    "name": "Прости оръжия за близък бой"
+  },
+  {
+    "index": "simple-ranged-weapons",
+    "name": "Прости оръжия за далечен бой"
+  },
+  {
+    "index": "simple-weapons",
+    "name": "Прости оръжия"
+  },
+  {
+    "index": "staffs",
+    "name": "Жезли"
+  },
+  {
+    "index": "tools",
+    "name": "Инструменти"
+  },
+  {
+    "index": "wands",
+    "name": "Пръчици"
+  },
+  {
+    "index": "weapons",
+    "name": "Оръжия"
+  },
+  {
+    "index": "wondrous-items",
+    "name": "Чудодейни предмети"
+  }
+]

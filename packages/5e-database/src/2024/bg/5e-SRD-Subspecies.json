@@ -1,0 +1,98 @@
+[
+  {
+    "index": "draconic-ancestor-black",
+    "name": "Драконов прародител: Черен"
+  },
+  {
+    "index": "draconic-ancestor-blue",
+    "name": "Драконов прародител: Син"
+  },
+  {
+    "index": "draconic-ancestor-brass",
+    "name": "Драконов прародител: Месинговен"
+  },
+  {
+    "index": "draconic-ancestor-bronze",
+    "name": "Драконов прародител: Бронзов"
+  },
+  {
+    "index": "draconic-ancestor-copper",
+    "name": "Драконов прародител: Меден"
+  },
+  {
+    "index": "draconic-ancestor-gold",
+    "name": "Драконов прародител: Златен"
+  },
+  {
+    "index": "draconic-ancestor-green",
+    "name": "Драконов прародител: Зелен"
+  },
+  {
+    "index": "draconic-ancestor-red",
+    "name": "Драконов прародител: Червен"
+  },
+  {
+    "index": "draconic-ancestor-silver",
+    "name": "Драконов прародител: Сребърен"
+  },
+  {
+    "index": "draconic-ancestor-white",
+    "name": "Драконов прародител: Бял"
+  },
+  {
+    "index": "elven-lineage-drow",
+    "name": "Елфическо потекло: Дроу"
+  },
+  {
+    "index": "elven-lineage-high-elf",
+    "name": "Елфическо потекло: Висш елф"
+  },
+  {
+    "index": "elven-lineage-wood-elf",
+    "name": "Елфическо потекло: Горски елф"
+  },
+  {
+    "index": "gnomish-lineage-forest-gnome",
+    "name": "Гномско потекло: Горски гном"
+  },
+  {
+    "index": "gnomish-lineage-rock-gnome",
+    "name": "Гномско потекло: Скален гном"
+  },
+  {
+    "index": "giant-ancestry-clouds-jaunt",
+    "name": "Великански произход: Облачен скок"
+  },
+  {
+    "index": "giant-ancestry-fires-burn",
+    "name": "Великански произход: Огнено изгаряне"
+  },
+  {
+    "index": "giant-ancestry-frosts-chill",
+    "name": "Великански произход: Смразяващ скреж"
+  },
+  {
+    "index": "giant-ancestry-hills-tumble",
+    "name": "Великански произход: Хълмово събаряне"
+  },
+  {
+    "index": "giant-ancestry-stones-endurance",
+    "name": "Великански произход: Каменна издръжливост"
+  },
+  {
+    "index": "giant-ancestry-storms-thunder",
+    "name": "Великански произход: Бурен гръм"
+  },
+  {
+    "index": "fiendish-legacy-abyssal",
+    "name": "Адско наследство: Бездънно"
+  },
+  {
+    "index": "fiendish-legacy-chthonic",
+    "name": "Адско наследство: Хтонично"
+  },
+  {
+    "index": "fiendish-legacy-infernal",
+    "name": "Адско наследство: Инфернално"
+  }
+]

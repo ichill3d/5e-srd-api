@@ -1,0 +1,376 @@
+[
+  {
+    "index": "acolyte",
+    "name": "Послушник",
+    "equipment_options": [
+      {
+        "desc": "Избери А или Б: (А) Калиграфски принадлежности, Книга (молитви), Свещен символ, Пергамент (10 листа), Роба, 8 ЗМ; или (Б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "calligraphers-supplies",
+                    "name": "Calligrapher's Supplies",
+                    "url": "/api/2024/equipment/calligraphers-supplies"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "book",
+                    "name": "Book",
+                    "note": "Prayers",
+                    "url": "/api/2024/equipment/book"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "holy-symbols",
+                    "name": "Holy Symbols",
+                    "url": "/api/2024/equipment-categories/holy-symbols"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 10,
+                  "of": {
+                    "index": "parchment",
+                    "name": "Parchment",
+                    "url": "/api/2024/equipment/parchment"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "robe",
+                    "name": "Robe",
+                    "url": "/api/2024/equipment/robe"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 8,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "criminal",
+    "name": "Престъпник",
+    "equipment_options": [
+      {
+        "desc": "Избери А или Б: (А) 2 Кинжала, Крадешки инструменти, Лост, 2 Кесии, Пътнически дрехи, 16 ЗМ; или (Б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "dagger",
+                    "name": "Dagger",
+                    "url": "/api/2024/equipment/dagger"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "thieves-tools",
+                    "name": "Thieves' Tools",
+                    "url": "/api/2024/equipment/thieves-tools"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "crowbar",
+                    "name": "Crowbar",
+                    "url": "/api/2024/equipment/crowbar"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 2,
+                  "of": {
+                    "index": "pouch",
+                    "name": "Pouch",
+                    "url": "/api/2024/equipment/pouch"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "clothes-travelers",
+                    "name": "Clothes, Traveler's",
+                    "url": "/api/2024/equipment/clothes-travelers"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 16,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "sage",
+    "name": "Мъдрец",
+    "equipment_options": [
+      {
+        "desc": "Избери А или Б: (А) Тояга, Калиграфски принадлежности, Книга (история), Пергамент (8 листа), Роба, 8 ЗМ; или (Б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quarterstaff",
+                    "name": "Quarterstaff",
+                    "url": "/api/2024/equipment/quarterstaff"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "calligraphers-supplies",
+                    "name": "Calligrapher's Supplies",
+                    "url": "/api/2024/equipment/calligraphers-supplies"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "book",
+                    "name": "Book",
+                    "note": "History",
+                    "url": "/api/2024/equipment/book"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 8,
+                  "of": {
+                    "index": "parchment",
+                    "name": "Parchment",
+                    "url": "/api/2024/equipment/parchment"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "robe",
+                    "name": "Robe",
+                    "url": "/api/2024/equipment/robe"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 8,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": "soldier",
+    "name": "Войник",
+    "proficiency_choices": [
+      {
+        "desc": "Избери един вид Игрален комплект (виж „Снаряжение“)",
+        "choose": 1,
+        "type": "proficiencies",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "tool-dice",
+                "name": "Tool: Dice",
+                "url": "/api/2024/proficiencies/tool-dice"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "tool-dragonchess",
+                "name": "Tool: Dragonchess",
+                "url": "/api/2024/proficiencies/tool-dragonchess"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "tool-playing-cards",
+                "name": "Tool: Playing Cards",
+                "url": "/api/2024/proficiencies/tool-playing-cards"
+              }
+            },
+            {
+              "option_type": "reference",
+              "item": {
+                "index": "tool-three-dragon-ante",
+                "name": "Tool: Three-Dragon Ante",
+                "url": "/api/2024/proficiencies/tool-three-dragon-ante"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "equipment_options": [
+      {
+        "desc": "Избери А или Б: (А) Копие, Къс лък, 20 Стрели, Игрален комплект (същият като по-горе), Лечителски комплект, Колчан, Пътнически дрехи, 14 ЗМ; или (Б) 50 ЗМ",
+        "choose": 1,
+        "type": "equipment",
+        "from": {
+          "option_set_type": "options_array",
+          "options": [
+            {
+              "option_type": "multiple",
+              "items": [
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "spear",
+                    "name": "Spear",
+                    "url": "/api/2024/equipment/spear"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "shortbow",
+                    "name": "Shortbow",
+                    "url": "/api/2024/equipment/shortbow"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 20,
+                  "of": {
+                    "index": "arrows",
+                    "name": "Arrows",
+                    "url": "/api/2024/equipment/arrows"
+                  }
+                },
+                {
+                  "option_type": "choice",
+                  "choice": {
+                    "choose": 1,
+                    "type": "equipment",
+                    "from": {
+                      "option_set_type": "equipment_category",
+                      "equipment_category": {
+                        "index": "gaming-sets",
+                        "name": "Gaming Sets",
+                        "url": "/api/2024/equipment-categories/gaming-sets"
+                      }
+                    }
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "healers-kit",
+                    "name": "Healer's Kit",
+                    "url": "/api/2024/equipment/healers-kit"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "quiver",
+                    "name": "Quiver",
+                    "url": "/api/2024/equipment/quiver"
+                  }
+                },
+                {
+                  "option_type": "counted_reference",
+                  "count": 1,
+                  "of": {
+                    "index": "clothes-travelers",
+                    "name": "Clothes, Traveler's",
+                    "url": "/api/2024/equipment/clothes-travelers"
+                  }
+                },
+                {
+                  "option_type": "money",
+                  "count": 14,
+                  "unit": "gp"
+                }
+              ]
+            },
+            {
+              "option_type": "money",
+              "count": 50,
+              "unit": "gp"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

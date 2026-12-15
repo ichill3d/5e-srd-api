@@ -1,0 +1,74 @@
+[
+  {
+    "index": "dragonborn",
+    "name": "Драконороден"
+  },
+  {
+    "index": "dwarf",
+    "name": "Джудже"
+  },
+  {
+    "index": "elf",
+    "name": "Елф"
+  },
+  {
+    "index": "gnome",
+    "name": "Гном"
+  },
+  {
+    "index": "goliath",
+    "name": "Голиат"
+  },
+  {
+    "index": "halfling",
+    "name": "Полуръст"
+  },
+  {
+    "index": "human",
+    "name": "Човек",
+    "size_options": {
+      "desc": "Избери размер, когато избираш този вид.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Small"
+          },
+          {
+            "option_type": "size",
+            "size": "Medium"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "index": "orc",
+    "name": "Орк"
+  },
+  {
+    "index": "tiefling",
+    "name": "Тифлинг",
+    "size_options": {
+      "desc": "Избери размер, когато избираш този вид.",
+      "choose": 1,
+      "type": "size_categories",
+      "from": {
+        "option_set_type": "options_array",
+        "options": [
+          {
+            "option_type": "size",
+            "size": "Small"
+          },
+          {
+            "option_type": "size",
+            "size": "Medium"
+          }
+        ]
+      }
+    }
+  }
+]

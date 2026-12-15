@@ -1,0 +1,79 @@
+[
+  {
+    "index": "common",
+    "name": "Общ"
+  },
+  {
+    "index": "common-sign-language",
+    "name": "Общ жестов език"
+  },
+  {
+    "index": "draconic",
+    "name": "Драконов"
+  },
+  {
+    "index": "dwarvish",
+    "name": "Джуджешки"
+  },
+  {
+    "index": "elvish",
+    "name": "Елфически"
+  },
+  {
+    "index": "giant",
+    "name": "Великански"
+  },
+  {
+    "index": "gnomish",
+    "name": "Гномски"
+  },
+  {
+    "index": "goblin",
+    "name": "Гоблински"
+  },
+  {
+    "index": "halfling",
+    "name": "Полуръстски"
+  },
+  {
+    "index": "orc",
+    "name": "Оркски"
+  },
+  {
+    "index": "abyssal",
+    "name": "Бездънен"
+  },
+  {
+    "index": "celestial",
+    "name": "Небесен"
+  },
+  {
+    "index": "deep-speech",
+    "name": "Глъбинна реч"
+  },
+  {
+    "index": "druidic",
+    "name": "Друидски"
+  },
+  {
+    "index": "infernal",
+    "name": "Адски"
+  },
+  {
+    "index": "primordial",
+    "name": "Първичен",
+    "note": "Първичният включва диалектите Аквански, Ауран, Игнан и Терански. Съществата, които знаят един от тези диалекти, могат да общуват с тези, които знаят друг."
+  },
+  {
+    "index": "sylvan",
+    "name": "Силвански"
+  },
+  {
+    "index": "thieves-cant",
+    "name": "Крадешки жаргон"
+  },
+  {
+    "index": "undercommon",
+    "name": "Подземен общ"
+  }
+]
